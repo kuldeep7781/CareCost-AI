@@ -1,4 +1,3 @@
-
 import Episode from "../models/Episode.js";
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -28,7 +27,7 @@ function buildEpisodeContext(episodes) {
     average_predicted_cost: Number((sum("predicted_cost") / total).toFixed(2)),
     average_actual_cost: Number((sum("actual_cost") / total).toFixed(2)),
     average_deviation_percentage: Number(
-      (sum("deviation_percentage") / total).toFixed(2)
+      (sum("deviation_percentage") / total).toFixed(2),
     ),
     status_counts: statuses,
     treatment_category_counts: categories,
@@ -39,8 +38,8 @@ function buildEpisodeContext(episodes) {
       predicted_cost: ep.predicted_cost,
       actual_cost: ep.actual_cost,
       deviation_percentage: ep.deviation_percentage,
-      status: ep.status
-    }))
+      status: ep.status,
+    })),
   };
 }
 
@@ -51,7 +50,7 @@ async function requestWithTimeout(url, options, timeoutMs = 45000) {
   try {
     return await fetch(url, {
       ...options,
-      signal: controller.signal
+      signal: controller.signal,
     });
   } finally {
     clearTimeout(timer);
@@ -73,13 +72,13 @@ async function callGemini(prompt) {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
-            "x-goog-api-key": key
+            "x-goog-api-key": key,
           },
           body: JSON.stringify({
             contents: [{ role: "user", parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.3, maxOutputTokens: 2048 }
-          })
-        }
+            generationConfig: { temperature: 0.3, maxOutputTokens: 2048 },
+          }),
+        },
       );
 
       const data = await response.json().catch(() => ({}));
@@ -122,29 +121,28 @@ async function callGroq(prompt) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Authorization: `Bearer ${key}`
+        Authorization: `Bearer ${key}`,
       },
       body: JSON.stringify({
         model,
         messages: [
           {
             role: "system",
-            content: "You are CareCost Insights AI Assistant. Use only supplied data. Never invent statistics. Do not provide medical advice. The records are synthetic."
+            content:
+              "You are CareCost Insights AI Assistant. Use only supplied data. Never invent statistics. Do not provide medical advice. The records are synthetic.",
           },
-          { role: "user", content: prompt }
+          { role: "user", content: prompt },
         ],
         temperature: 0.3,
-        max_tokens: 2048
-      })
-    }
+        max_tokens: 2048,
+      }),
+    },
   );
 
   const data = await response.json().catch(() => ({}));
 
   if (!response.ok) {
-    throw new Error(
-      data?.error?.message || `Groq HTTP ${response.status}`
-    );
+    throw new Error(data?.error?.message || `Groq HTTP ${response.status}`);
   }
 
   const answer = data?.choices?.[0]?.message?.content?.trim();
@@ -168,28 +166,29 @@ async function callOpenRouter(prompt) {
         "Content-Type": "application/json",
         Authorization: `Bearer ${key}`,
         "HTTP-Referer": "http://localhost:5173",
-        "X-Title": "CareCost Insights"
+        "X-Title": "CareCost Insights",
       },
       body: JSON.stringify({
         model,
         messages: [
           {
             role: "system",
-            content: "You are CareCost Insights AI Assistant. Use only supplied data. Never invent statistics. Do not provide medical advice. The records are synthetic."
+            content:
+              "You are CareCost Insights AI Assistant. Use only supplied data. Never invent statistics. Do not provide medical advice. The records are synthetic.",
           },
-          { role: "user", content: prompt }
+          { role: "user", content: prompt },
         ],
         temperature: 0.3,
-        max_tokens: 2048
-      })
-    }
+        max_tokens: 2048,
+      }),
+    },
   );
 
   const data = await response.json().catch(() => ({}));
 
   if (!response.ok) {
     throw new Error(
-      data?.error?.message || `OpenRouter HTTP ${response.status}`
+      data?.error?.message || `OpenRouter HTTP ${response.status}`,
     );
   }
 
@@ -200,15 +199,13 @@ async function callOpenRouter(prompt) {
   return {
     answer,
     provider: "OpenRouter",
-    model: data.model || model
+    model: data.model || model,
   };
 }
 
 export const chatWithAssistant = async (req, res) => {
   const message =
-    typeof req.body?.message === "string"
-      ? req.body.message.trim()
-      : "";
+    typeof req.body?.message === "string" ? req.body.message.trim() : "";
 
   if (!message) {
     return res.status(400).json({ message: "Enter a question." });
@@ -251,7 +248,7 @@ ${message}
     const providers = [
       ["Gemini", callGemini],
       ["Groq", callGroq],
-      ["OpenRouter", callOpenRouter]
+      ["OpenRouter", callOpenRouter],
     ];
 
     const failures = [];
@@ -263,14 +260,14 @@ ${message}
         const result = await providerCall(prompt);
 
         console.log(
-          `AI response generated by ${result.provider}: ${result.model}`
+          `AI response generated by ${result.provider}: ${result.model}`,
         );
 
         return res.json({
           answer: result.answer,
           provider: result.provider,
           model: result.model,
-          context_episode_count: context.total_episodes
+          context_episode_count: context.total_episodes,
         });
       } catch (error) {
         console.error(`${name} failed:`, error.message);
@@ -280,14 +277,13 @@ ${message}
 
     return res.status(503).json({
       message: "All configured AI providers are unavailable. Please retry.",
-      errors: failures
+      errors: failures,
     });
-
   } catch (error) {
     console.error("AI Assistant controller error:", error);
 
     return res.status(500).json({
-      message: "Unable to process the AI Assistant request."
+      message: "Unable to process the AI Assistant request.",
     });
   }
 };

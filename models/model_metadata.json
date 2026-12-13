@@ -1,0 +1,31 @@
+{
+  "project": "CareCost Insights",
+  "created_at_utc": "2026-12-13T15:20:53.004658+00:00",
+  "selected_model": "Linear Regression",
+  "selection_metric": "lowest mean cross-validation MAE",
+  "dataset_path": "C:\\Users\\kulde_jj6omwy\\Desktop\\carecost-insights\\data\\episodes.csv",
+  "dataset_rows": 10000,
+  "training_rows": 8000,
+  "test_rows": 2000,
+  "cv_folds": 5,
+  "test_metrics": {
+    "mae_inr": 9685.62,
+    "rmse_inr": 12373.76,
+    "r2": 0.92128
+  },
+  "features": [
+    "planned_stay_days",
+    "planned_procedures",
+    "planned_investigations",
+    "age_band",
+    "treatment_category",
+    "complexity",
+    "region",
+    "insurance_category"
+  ],
+  "target": "actual_episode_cost",
+  "sklearn_version": "1.10.0",
+  "python_version": "3.14.5",
+  "model_artifact": "models\\cost_prediction_model.pkl",
+  "synthetic_data_disclaimer": "Metrics describe performance on synthetic educational data, not real hospital costs or clinical outcomes."
+}

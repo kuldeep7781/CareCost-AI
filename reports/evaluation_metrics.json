@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-12-13T15:26:51.694930+00:00",
+  "dataset_rows": 10000,
+  "test_rows": 2000,
+  "mae_inr": 9685.62,
+  "rmse_inr": 12373.76,
+  "r2": 0.92128,
+  "mean_error_actual_minus_predicted_inr": 608.14,
+  "median_absolute_error_inr": 8118.06,
+  "model_artifact": "models\\cost_prediction_model.pkl",
+  "sklearn_version": "1.10.0",
+  "interpretation_note": "Residual = actual cost minus predicted cost. Positive residual means underprediction; negative residual means overprediction. All metrics are based on synthetic educational data."
+}
