@@ -1,0 +1,1501 @@
+episode_id,age_band,treatment_category,complexity,region,planned_stay_days,planned_procedures,planned_investigations,insurance_category,actual_episode_cost
+EP0001,46-60,Orthopedics,Medium,South,4,0,6,Self-Pay,120278.43
+EP0002,60+,Cardiology,Medium,Central,12,3,3,Public,211529.86
+EP0003,18-30,Cardiology,Low,Central,7,4,7,Public,175612.48
+EP0004,46-60,Orthopedics,Medium,West,4,4,4,Self-Pay,172517.5
+EP0005,46-60,Orthopedics,Medium,South,7,3,3,Self-Pay,173124.97
+EP0006,60+,Orthopedics,Medium,North,7,1,8,Public,157878.31
+EP0007,18-30,General Surgery,Medium,West,1,1,4,Public,97595.74
+EP0008,18-30,Cardiology,Medium,South,6,4,1,Private,165958.5
+EP0009,46-60,General Surgery,Medium,South,9,4,6,Private,213779.95
+EP0010,31-45,General Surgery,High,North,2,3,1,Self-Pay,147653.84
+EP0011,46-60,Orthopedics,High,West,14,1,5,Public,256213.41
+EP0012,46-60,Orthopedics,High,South,3,4,7,Self-Pay,194037.03
+EP0013,46-60,Oncology,High,South,10,1,6,Private,242166.59
+EP0014,46-60,Oncology,Low,South,5,4,2,Private,200529.33
+EP0015,60+,General Surgery,Low,North,9,0,4,Self-Pay,113868.03
+EP0016,18-30,Cardiology,Low,West,4,2,2,Private,148483.15
+EP0017,60+,Orthopedics,Medium,West,1,5,1,Public,148016.33
+EP0018,60+,Orthopedics,High,West,4,0,3,Self-Pay,173184.26
+EP0019,60+,General Surgery,Low,West,6,5,3,Public,171909.96
+EP0020,46-60,Oncology,High,Central,5,4,7,Public,219267.21
+EP0021,31-45,Cardiology,Low,Central,14,2,1,Private,172279.51
+EP0022,18-30,Oncology,High,West,13,2,9,Public,291016.91
+EP0023,31-45,Oncology,Medium,North,1,4,6,Self-Pay,162870.86
+EP0024,60+,Oncology,Low,Central,4,4,4,Public,169372.45
+EP0025,60+,Oncology,Medium,South,6,1,3,Public,150750.49
+EP0026,31-45,Orthopedics,Medium,Central,13,4,3,Public,181751.28
+EP0027,31-45,Orthopedics,Medium,South,15,3,2,Public,208591.36
+EP0028,31-45,Oncology,Medium,West,10,4,2,Public,220422.82
+EP0029,60+,Cardiology,High,Central,10,3,5,Private,232901.0
+EP0030,60+,General Surgery,Medium,North,14,4,9,Self-Pay,240797.03
+EP0031,18-30,Cardiology,Medium,Central,4,1,2,Private,117709.97
+EP0032,18-30,Cardiology,Medium,Central,15,3,2,Self-Pay,214158.1
+EP0033,60+,Cardiology,High,Central,14,0,6,Self-Pay,212604.42
+EP0034,31-45,Oncology,Medium,West,9,3,2,Self-Pay,201042.37
+EP0035,31-45,Orthopedics,Medium,North,5,1,4,Self-Pay,143578.4
+EP0036,18-30,Cardiology,Low,Central,8,5,6,Self-Pay,189572.21
+EP0037,60+,Oncology,Low,North,9,3,5,Public,181118.17
+EP0038,18-30,Cardiology,Medium,West,10,4,1,Private,236395.18
+EP0039,18-30,Cardiology,Low,South,5,4,6,Private,177907.26
+EP0040,46-60,Oncology,Medium,Central,6,5,1,Public,200600.71
+EP0041,46-60,Orthopedics,High,North,1,1,3,Self-Pay,140028.74
+EP0042,46-60,Orthopedics,Low,North,11,2,5,Private,187808.23
+EP0043,31-45,General Surgery,Medium,West,12,4,5,Public,246379.51
+EP0044,60+,Oncology,Medium,Central,15,0,6,Public,202549.79
+EP0045,60+,General Surgery,High,South,7,1,8,Private,193589.97
+EP0046,60+,General Surgery,Medium,North,4,3,5,Private,129567.38
+EP0047,60+,General Surgery,High,Central,11,3,1,Self-Pay,187269.42
+EP0048,46-60,Orthopedics,Medium,South,2,0,5,Self-Pay,98969.38
+EP0049,31-45,Oncology,Low,North,5,4,3,Private,153342.41
+EP0050,31-45,General Surgery,Medium,North,12,1,4,Self-Pay,178256.86
+EP0051,46-60,Oncology,High,South,3,0,8,Public,180609.61
+EP0052,31-45,Oncology,Medium,South,6,4,7,Self-Pay,212929.95
+EP0053,46-60,Orthopedics,High,West,8,1,5,Self-Pay,214203.14
+EP0054,60+,General Surgery,High,Central,7,3,2,Public,171858.51
+EP0055,46-60,General Surgery,Low,Central,3,1,6,Self-Pay,87748.35
+EP0056,60+,Oncology,Low,West,8,5,6,Public,208715.05
+EP0057,60+,Cardiology,Medium,North,2,2,6,Self-Pay,137751.12
+EP0058,18-30,Orthopedics,Medium,South,10,1,9,Private,182373.64
+EP0059,46-60,Orthopedics,High,South,9,2,8,Self-Pay,232289.26
+EP0060,18-30,Orthopedics,High,South,4,1,8,Private,177593.45
+EP0061,46-60,Orthopedics,Medium,North,1,2,1,Private,96167.21
+EP0062,46-60,General Surgery,Low,South,8,5,5,Private,180161.15
+EP0063,18-30,General Surgery,High,South,7,3,7,Private,220327.49
+EP0064,18-30,Cardiology,Medium,West,11,4,6,Private,251965.38
+EP0065,46-60,Orthopedics,High,North,13,2,5,Public,230707.23
+EP0066,31-45,Orthopedics,Medium,Central,5,5,8,Public,166728.87
+EP0067,60+,Oncology,Medium,West,10,2,3,Public,216090.94
+EP0068,18-30,General Surgery,Low,West,13,3,6,Private,191200.52
+EP0069,60+,Orthopedics,Medium,Central,5,2,5,Self-Pay,144850.94
+EP0070,31-45,Cardiology,Medium,West,7,5,8,Public,230800.19
+EP0071,31-45,Cardiology,Medium,North,5,5,4,Self-Pay,192051.54
+EP0072,31-45,General Surgery,Low,South,8,0,8,Self-Pay,148556.01
+EP0073,18-30,Cardiology,High,North,11,3,2,Private,249108.92
+EP0074,31-45,Cardiology,High,Central,13,0,9,Private,228846.69
+EP0075,18-30,General Surgery,Low,Central,6,3,9,Private,131177.57
+EP0076,31-45,Orthopedics,Low,West,13,2,6,Public,196888.63
+EP0077,60+,Orthopedics,Low,North,5,5,4,Private,141129.48
+EP0078,60+,Cardiology,Medium,North,9,0,4,Public,144591.48
+EP0079,46-60,Cardiology,Medium,Central,11,2,6,Public,195065.07
+EP0080,60+,Orthopedics,Medium,North,2,5,5,Public,171823.6
+EP0081,46-60,General Surgery,Low,Central,1,3,6,Public,89538.62
+EP0082,60+,Cardiology,Medium,North,8,5,7,Private,234505.13
+EP0083,18-30,Oncology,Medium,North,12,2,7,Public,223061.85
+EP0084,60+,General Surgery,Medium,North,3,0,9,Private,92114.74
+EP0085,46-60,Cardiology,High,Central,14,0,8,Private,242018.99
+EP0086,46-60,Cardiology,Low,West,11,5,6,Public,220223.54
+EP0087,31-45,Oncology,Medium,North,12,2,6,Private,234585.34
+EP0088,18-30,Oncology,Medium,Central,12,1,5,Self-Pay,179169.67
+EP0089,60+,Orthopedics,Medium,Central,12,3,1,Private,187444.53
+EP0090,31-45,General Surgery,High,North,7,3,9,Private,200994.47
+EP0091,60+,General Surgery,Medium,North,10,2,9,Public,186556.86
+EP0092,60+,Orthopedics,High,West,13,1,9,Public,269099.28
+EP0093,31-45,General Surgery,Low,Central,11,0,8,Private,142912.81
+EP0094,31-45,General Surgery,Low,Central,8,4,3,Public,141332.41
+EP0095,31-45,General Surgery,High,South,15,4,1,Self-Pay,247778.49
+EP0096,31-45,General Surgery,Medium,Central,13,2,8,Self-Pay,196264.13
+EP0097,31-45,General Surgery,Medium,West,13,1,7,Public,214777.17
+EP0098,60+,Oncology,Low,South,6,1,5,Private,139244.04
+EP0099,31-45,General Surgery,Low,South,12,3,7,Self-Pay,176847.65
+EP0100,18-30,Oncology,High,South,10,0,4,Self-Pay,242482.69
+EP0101,46-60,General Surgery,Low,North,14,5,9,Private,217278.7
+EP0102,31-45,Orthopedics,Medium,North,9,1,2,Public,148858.64
+EP0103,31-45,Cardiology,Low,Central,7,5,9,Self-Pay,181270.65
+EP0104,60+,Oncology,Medium,South,15,4,9,Private,273457.71
+EP0105,31-45,General Surgery,Low,West,10,5,5,Private,194557.51
+EP0106,31-45,Orthopedics,Medium,North,5,0,1,Self-Pay,113841.52
+EP0107,31-45,Cardiology,Low,West,8,0,7,Public,150744.87
+EP0108,60+,Oncology,High,West,15,5,4,Self-Pay,338199.77
+EP0109,31-45,Cardiology,Low,North,2,2,9,Private,98357.7
+EP0110,46-60,Orthopedics,Medium,North,7,1,6,Self-Pay,162717.01
+EP0111,60+,Oncology,High,North,15,2,3,Public,284585.41
+EP0112,46-60,Cardiology,Medium,North,4,5,6,Private,177216.07
+EP0113,60+,General Surgery,Medium,South,9,1,6,Public,176453.18
+EP0114,31-45,Oncology,Medium,South,12,3,5,Self-Pay,226491.71
+EP0115,46-60,Cardiology,Medium,South,1,2,2,Self-Pay,120320.2
+EP0116,60+,Orthopedics,Medium,South,7,2,2,Public,151418.0
+EP0117,18-30,Orthopedics,High,Central,6,5,7,Self-Pay,222915.51
+EP0118,31-45,Oncology,Medium,South,8,4,2,Public,189620.63
+EP0119,60+,Cardiology,Medium,North,5,5,6,Self-Pay,211381.77
+EP0120,18-30,Oncology,High,West,15,2,5,Public,293040.74
+EP0121,60+,Oncology,Medium,South,1,1,4,Public,142338.95
+EP0122,18-30,Cardiology,Low,Central,1,4,7,Private,131344.5
+EP0123,31-45,Cardiology,Medium,North,9,5,8,Private,226994.78
+EP0124,46-60,General Surgery,High,West,15,5,4,Public,283166.77
+EP0125,18-30,Cardiology,Low,West,10,2,1,Self-Pay,187983.47
+EP0126,60+,Orthopedics,Medium,South,6,2,1,Self-Pay,144461.78
+EP0127,31-45,Oncology,Low,West,10,3,1,Self-Pay,186150.02
+EP0128,18-30,Oncology,Medium,South,5,5,1,Public,206532.52
+EP0129,60+,Orthopedics,Low,South,15,2,5,Public,206709.0
+EP0130,60+,Cardiology,Medium,North,1,0,4,Public,125913.86
+EP0131,60+,Orthopedics,High,North,6,4,9,Public,223347.99
+EP0132,18-30,Orthopedics,Medium,Central,6,0,3,Private,113689.5
+EP0133,18-30,General Surgery,Medium,North,3,4,7,Public,152336.92
+EP0134,18-30,Orthopedics,High,North,13,5,8,Self-Pay,274888.59
+EP0135,46-60,Oncology,High,South,8,3,6,Private,243416.93
+EP0136,18-30,Orthopedics,Low,North,14,2,1,Self-Pay,189802.66
+EP0137,18-30,Oncology,Medium,South,15,2,8,Public,280138.66
+EP0138,18-30,Oncology,Low,South,1,2,3,Private,116882.46
+EP0139,46-60,Oncology,High,North,1,5,8,Public,205923.11
+EP0140,18-30,Cardiology,High,Central,6,4,4,Private,203158.52
+EP0141,60+,General Surgery,Medium,Central,10,2,8,Self-Pay,174177.61
+EP0142,18-30,Oncology,High,West,13,0,1,Public,252639.75
+EP0143,60+,Oncology,Medium,West,1,2,3,Public,160380.78
+EP0144,60+,Cardiology,Medium,North,6,5,6,Private,206701.08
+EP0145,60+,Oncology,Low,Central,1,3,9,Private,117759.09
+EP0146,46-60,Orthopedics,High,South,14,0,2,Public,224800.18
+EP0147,46-60,Orthopedics,Low,West,13,2,1,Private,167429.99
+EP0148,46-60,General Surgery,High,South,6,2,3,Public,197976.15
+EP0149,18-30,Oncology,High,West,3,1,4,Private,169872.35
+EP0150,60+,Cardiology,High,North,14,4,5,Self-Pay,264860.01
+EP0151,46-60,Orthopedics,Low,Central,14,0,3,Private,147358.37
+EP0152,46-60,Cardiology,Medium,West,15,1,2,Self-Pay,232742.01
+EP0153,18-30,Cardiology,Medium,Central,8,3,2,Private,162740.16
+EP0154,46-60,Orthopedics,Medium,South,13,4,7,Private,234177.25
+EP0155,18-30,Cardiology,Low,North,15,0,9,Public,195653.67
+EP0156,31-45,Orthopedics,High,Central,6,2,2,Private,174073.39
+EP0157,46-60,Cardiology,Medium,North,13,0,7,Private,187313.86
+EP0158,31-45,Orthopedics,Medium,Central,11,2,7,Self-Pay,170633.88
+EP0159,18-30,Oncology,Medium,South,13,4,7,Private,281131.08
+EP0160,60+,General Surgery,Medium,South,1,2,3,Public,113468.79
+EP0161,46-60,Orthopedics,Medium,North,15,3,7,Self-Pay,243489.39
+EP0162,18-30,Orthopedics,Medium,South,5,5,1,Public,174296.34
+EP0163,60+,General Surgery,High,West,8,2,1,Public,196691.64
+EP0164,60+,Orthopedics,Medium,Central,3,3,5,Public,139485.57
+EP0165,31-45,Orthopedics,High,South,12,5,2,Public,275291.36
+EP0166,18-30,Cardiology,High,West,6,4,9,Self-Pay,260277.91
+EP0167,60+,General Surgery,Low,North,5,4,7,Private,139961.29
+EP0168,46-60,Oncology,High,West,6,0,4,Public,217314.52
+EP0169,46-60,Orthopedics,Low,North,10,3,4,Self-Pay,139965.4
+EP0170,31-45,General Surgery,High,North,1,3,2,Public,160287.44
+EP0171,60+,Cardiology,Medium,Central,7,1,5,Private,146877.13
+EP0172,18-30,Oncology,High,Central,9,1,4,Self-Pay,214140.59
+EP0173,46-60,General Surgery,High,West,2,5,1,Self-Pay,176783.07
+EP0174,60+,Oncology,High,Central,10,5,8,Private,244079.67
+EP0175,60+,Oncology,High,Central,15,1,3,Self-Pay,248076.45
+EP0176,31-45,Oncology,Medium,Central,5,5,6,Private,169481.63
+EP0177,46-60,Orthopedics,Low,West,10,2,4,Self-Pay,165403.87
+EP0178,46-60,Orthopedics,Medium,South,4,1,9,Self-Pay,138650.84
+EP0179,18-30,Cardiology,Low,Central,6,3,7,Private,146399.61
+EP0180,46-60,Cardiology,Medium,Central,6,2,9,Private,174066.51
+EP0181,18-30,General Surgery,Medium,West,11,5,3,Self-Pay,211471.86
+EP0182,46-60,Cardiology,High,South,2,4,1,Self-Pay,195854.93
+EP0183,31-45,Oncology,Medium,Central,2,0,5,Private,129372.15
+EP0184,46-60,Oncology,High,North,4,1,3,Private,179012.94
+EP0185,18-30,Orthopedics,Low,West,1,4,6,Self-Pay,122261.96
+EP0186,18-30,Oncology,High,Central,9,5,8,Self-Pay,269931.95
+EP0187,31-45,General Surgery,High,Central,14,3,4,Self-Pay,227047.34
+EP0188,46-60,Oncology,Medium,North,14,0,5,Private,220489.67
+EP0189,46-60,Oncology,Medium,North,13,4,5,Self-Pay,252258.73
+EP0190,31-45,General Surgery,High,West,7,0,4,Public,164449.15
+EP0191,46-60,Cardiology,Low,West,12,1,4,Private,177169.49
+EP0192,46-60,Cardiology,Medium,North,7,5,4,Self-Pay,204844.17
+EP0193,18-30,General Surgery,Medium,West,15,3,4,Private,204617.22
+EP0194,46-60,Orthopedics,Low,North,3,5,4,Public,137324.43
+EP0195,46-60,Oncology,Medium,Central,15,0,5,Private,194616.59
+EP0196,31-45,General Surgery,Low,North,11,4,2,Self-Pay,183426.07
+EP0197,31-45,Oncology,Low,North,15,1,2,Public,205573.39
+EP0198,60+,Orthopedics,Low,South,12,1,9,Public,198534.96
+EP0199,18-30,Oncology,High,North,3,5,2,Self-Pay,214990.5
+EP0200,46-60,General Surgery,Medium,North,1,4,6,Self-Pay,130933.33
+EP0201,46-60,Oncology,High,South,3,4,2,Self-Pay,209700.85
+EP0202,60+,Cardiology,Medium,West,3,0,5,Private,128513.17
+EP0203,46-60,Orthopedics,Medium,South,4,5,4,Private,206935.88
+EP0204,18-30,Orthopedics,Medium,Central,4,5,7,Private,173186.03
+EP0205,60+,Orthopedics,Medium,South,3,2,7,Self-Pay,132805.74
+EP0206,18-30,General Surgery,Low,Central,10,5,6,Self-Pay,201671.71
+EP0207,60+,Orthopedics,Medium,West,12,1,5,Private,195815.24
+EP0208,60+,Cardiology,Low,South,8,0,1,Public,137693.82
+EP0209,31-45,General Surgery,Medium,South,8,4,3,Private,191035.17
+EP0210,18-30,Cardiology,Medium,West,13,5,9,Public,254094.55
+EP0211,46-60,Oncology,Low,Central,13,0,1,Self-Pay,152072.08
+EP0212,46-60,Oncology,Low,South,1,5,5,Self-Pay,175457.98
+EP0213,18-30,Oncology,High,Central,7,4,2,Private,213802.06
+EP0214,46-60,Oncology,Medium,South,11,3,4,Private,239904.04
+EP0215,46-60,Cardiology,Low,North,2,4,1,Self-Pay,120378.38
+EP0216,18-30,General Surgery,High,South,1,4,3,Private,166859.28
+EP0217,60+,General Surgery,Low,West,3,4,7,Self-Pay,157123.08
+EP0218,18-30,Orthopedics,Medium,West,4,5,3,Self-Pay,181775.15
+EP0219,60+,Cardiology,High,Central,13,2,4,Public,228361.83
+EP0220,46-60,Oncology,Low,South,6,4,2,Private,165399.64
+EP0221,46-60,Cardiology,Low,Central,10,1,3,Self-Pay,139397.5
+EP0222,46-60,Orthopedics,Low,Central,14,1,9,Private,192398.72
+EP0223,31-45,Orthopedics,Medium,North,5,0,3,Public,133385.98
+EP0224,60+,Cardiology,Low,North,15,2,5,Public,194655.88
+EP0225,31-45,Cardiology,Medium,West,15,0,2,Private,216671.14
+EP0226,31-45,Cardiology,Low,Central,14,1,4,Private,174198.2
+EP0227,18-30,General Surgery,Medium,West,4,1,7,Self-Pay,138918.11
+EP0228,31-45,Oncology,High,South,8,3,7,Public,246437.15
+EP0229,18-30,Cardiology,High,Central,11,4,3,Public,248173.67
+EP0230,18-30,Cardiology,Medium,Central,12,1,5,Public,184483.93
+EP0231,31-45,Cardiology,Medium,South,14,5,1,Private,254801.24
+EP0232,60+,Orthopedics,Medium,South,4,5,1,Self-Pay,156903.72
+EP0233,60+,Orthopedics,Medium,West,13,0,5,Private,188988.24
+EP0234,60+,General Surgery,Medium,West,10,0,9,Private,207265.13
+EP0235,60+,Oncology,Low,South,12,4,1,Private,236080.96
+EP0236,60+,General Surgery,High,West,13,4,1,Self-Pay,255613.83
+EP0237,31-45,Oncology,Medium,South,2,3,4,Private,180796.05
+EP0238,31-45,Orthopedics,Low,Central,15,2,4,Public,195052.85
+EP0239,46-60,Orthopedics,Medium,Central,3,0,2,Public,91997.47
+EP0240,60+,Orthopedics,Medium,North,6,4,9,Public,177600.8
+EP0241,31-45,General Surgery,High,Central,8,0,9,Self-Pay,182524.12
+EP0242,46-60,Cardiology,High,South,8,4,2,Private,241680.73
+EP0243,60+,Cardiology,High,West,15,1,9,Self-Pay,281525.94
+EP0244,18-30,Orthopedics,Low,North,11,0,6,Private,161474.72
+EP0245,46-60,Cardiology,Medium,West,15,1,8,Public,225915.2
+EP0246,31-45,Cardiology,Medium,South,9,0,4,Private,173300.02
+EP0247,18-30,General Surgery,Low,Central,7,2,2,Private,98632.92
+EP0248,18-30,Oncology,Medium,North,13,3,2,Private,213948.1
+EP0249,18-30,Orthopedics,High,South,2,5,9,Self-Pay,204878.82
+EP0250,46-60,Orthopedics,Low,North,8,5,1,Private,171219.45
+EP0251,31-45,General Surgery,Medium,North,7,5,7,Private,178737.16
+EP0252,18-30,General Surgery,Low,Central,8,1,3,Private,98882.7
+EP0253,60+,Cardiology,Low,South,12,4,3,Self-Pay,214606.99
+EP0254,18-30,Orthopedics,Low,West,3,5,2,Self-Pay,161087.96
+EP0255,18-30,Oncology,High,North,7,2,6,Self-Pay,232846.21
+EP0256,46-60,General Surgery,High,North,10,5,2,Private,253821.58
+EP0257,46-60,Oncology,High,West,13,0,4,Public,275085.14
+EP0258,31-45,Oncology,Medium,South,9,1,9,Public,201350.86
+EP0259,60+,Orthopedics,Low,North,3,0,9,Public,112345.92
+EP0260,46-60,Orthopedics,Medium,North,14,0,6,Private,194380.43
+EP0261,18-30,General Surgery,Medium,North,10,0,4,Public,163945.2
+EP0262,31-45,Orthopedics,High,South,6,3,7,Public,215618.26
+EP0263,18-30,Orthopedics,Low,South,2,3,1,Public,99735.64
+EP0264,18-30,Orthopedics,Medium,West,2,4,4,Private,170580.87
+EP0265,46-60,Oncology,Low,South,5,1,5,Public,148293.55
+EP0266,31-45,General Surgery,Medium,South,5,2,8,Public,143797.64
+EP0267,60+,Cardiology,High,Central,13,2,2,Private,221515.28
+EP0268,60+,Oncology,Medium,West,7,2,5,Self-Pay,188610.95
+EP0269,46-60,Orthopedics,Medium,North,12,0,6,Public,169419.03
+EP0270,46-60,Oncology,Medium,South,2,3,5,Self-Pay,159469.82
+EP0271,31-45,Orthopedics,Medium,North,11,1,9,Public,196716.25
+EP0272,60+,Orthopedics,High,North,14,0,1,Private,220548.73
+EP0273,60+,Oncology,High,Central,13,3,3,Self-Pay,243741.4
+EP0274,60+,General Surgery,High,South,7,3,2,Self-Pay,216746.09
+EP0275,18-30,Orthopedics,High,West,5,5,3,Self-Pay,200122.4
+EP0276,60+,General Surgery,Medium,South,14,5,9,Self-Pay,253993.63
+EP0277,18-30,Cardiology,Medium,North,6,1,9,Public,166226.89
+EP0278,31-45,Orthopedics,Medium,West,8,1,2,Public,150507.83
+EP0279,18-30,General Surgery,Medium,South,10,1,3,Self-Pay,168453.45
+EP0280,31-45,General Surgery,High,North,13,0,4,Public,207423.02
+EP0281,60+,Cardiology,Low,North,14,4,9,Self-Pay,246624.88
+EP0282,60+,General Surgery,High,Central,12,1,3,Self-Pay,204916.78
+EP0283,31-45,General Surgery,Medium,Central,4,5,7,Private,176373.57
+EP0284,46-60,Cardiology,Medium,Central,13,4,3,Self-Pay,207200.18
+EP0285,31-45,Orthopedics,Medium,North,7,0,7,Public,165798.65
+EP0286,46-60,General Surgery,High,South,6,4,7,Self-Pay,201609.74
+EP0287,18-30,General Surgery,Medium,Central,10,2,9,Private,169172.36
+EP0288,18-30,General Surgery,Medium,South,2,4,2,Public,127697.04
+EP0289,18-30,Oncology,Low,Central,15,1,6,Private,203729.34
+EP0290,60+,Cardiology,Medium,West,8,0,9,Private,190364.31
+EP0291,18-30,Oncology,Low,West,10,1,2,Self-Pay,166292.56
+EP0292,46-60,Cardiology,High,Central,9,5,2,Private,236398.31
+EP0293,18-30,Orthopedics,Medium,North,5,2,5,Private,144474.13
+EP0294,31-45,Orthopedics,Medium,Central,10,5,8,Public,195198.43
+EP0295,31-45,General Surgery,Low,Central,4,1,9,Private,102358.62
+EP0296,60+,Cardiology,Low,North,6,1,2,Self-Pay,109717.87
+EP0297,31-45,Orthopedics,High,West,8,1,5,Self-Pay,222200.68
+EP0298,46-60,Cardiology,Low,South,11,3,7,Self-Pay,202052.55
+EP0299,18-30,Orthopedics,Low,Central,15,2,6,Private,185095.05
+EP0300,60+,Oncology,Low,North,3,1,6,Public,126934.0
+EP0301,18-30,Orthopedics,High,Central,10,1,7,Self-Pay,221262.2
+EP0302,18-30,Oncology,High,North,11,5,3,Private,292546.53
+EP0303,46-60,Orthopedics,Medium,South,11,5,3,Self-Pay,239089.13
+EP0304,31-45,General Surgery,Medium,South,1,1,9,Self-Pay,114339.5
+EP0305,31-45,Oncology,Medium,West,4,0,8,Public,148762.5
+EP0306,18-30,Orthopedics,High,North,15,3,5,Self-Pay,266568.25
+EP0307,60+,General Surgery,Medium,North,4,5,6,Public,166852.81
+EP0308,31-45,Oncology,Low,West,1,0,1,Private,106351.32
+EP0309,60+,General Surgery,Low,West,9,3,1,Self-Pay,156684.19
+EP0310,31-45,Cardiology,Low,North,3,1,4,Private,99462.07
+EP0311,60+,Cardiology,Medium,West,5,2,2,Private,155150.01
+EP0312,46-60,Oncology,High,South,6,4,7,Private,241686.36
+EP0313,60+,Orthopedics,Medium,Central,8,4,2,Self-Pay,174468.64
+EP0314,46-60,Oncology,Low,South,6,1,2,Public,150123.17
+EP0315,46-60,General Surgery,Low,West,3,5,5,Self-Pay,148635.58
+EP0316,60+,Orthopedics,High,North,6,0,4,Private,175332.43
+EP0317,46-60,Cardiology,Medium,North,1,2,8,Public,115149.61
+EP0318,18-30,Orthopedics,High,South,4,3,4,Private,173049.68
+EP0319,46-60,Cardiology,Medium,North,6,1,6,Public,158157.75
+EP0320,31-45,Orthopedics,Medium,West,7,2,5,Self-Pay,174826.94
+EP0321,60+,Orthopedics,Low,South,11,2,2,Public,182483.99
+EP0322,18-30,Orthopedics,Low,North,13,5,8,Self-Pay,221793.54
+EP0323,60+,General Surgery,Medium,Central,11,3,2,Private,156788.61
+EP0324,31-45,General Surgery,High,Central,10,2,9,Public,213445.98
+EP0325,31-45,Oncology,Medium,West,3,5,9,Private,209092.98
+EP0326,31-45,Oncology,Medium,North,9,0,3,Public,169055.34
+EP0327,46-60,Cardiology,Low,West,12,5,4,Self-Pay,208324.81
+EP0328,46-60,General Surgery,High,South,12,0,8,Public,222782.24
+EP0329,60+,Cardiology,High,Central,7,0,9,Public,190745.81
+EP0330,60+,Oncology,Medium,South,14,2,3,Self-Pay,224926.24
+EP0331,18-30,Cardiology,High,North,1,5,5,Self-Pay,207652.29
+EP0332,18-30,Oncology,Medium,West,2,0,8,Self-Pay,155057.56
+EP0333,60+,General Surgery,Medium,West,1,3,3,Public,122486.95
+EP0334,46-60,Orthopedics,High,West,11,2,7,Private,249690.67
+EP0335,31-45,General Surgery,High,South,9,5,8,Public,261672.45
+EP0336,60+,Cardiology,Medium,Central,9,5,3,Public,200410.36
+EP0337,18-30,Cardiology,Low,South,7,4,2,Private,161252.93
+EP0338,46-60,General Surgery,Medium,South,10,5,7,Self-Pay,213228.22
+EP0339,60+,General Surgery,High,North,3,2,9,Public,179482.19
+EP0340,60+,Oncology,Low,North,13,3,1,Private,179732.15
+EP0341,46-60,Cardiology,Medium,North,15,5,3,Self-Pay,242621.69
+EP0342,60+,Cardiology,Medium,Central,5,4,5,Self-Pay,174185.65
+EP0343,46-60,General Surgery,Medium,Central,15,2,3,Public,202506.53
+EP0344,31-45,Orthopedics,Medium,North,4,0,1,Self-Pay,124032.58
+EP0345,46-60,Cardiology,High,North,7,1,7,Self-Pay,218079.52
+EP0346,46-60,Orthopedics,Low,Central,14,1,7,Private,174056.93
+EP0347,46-60,General Surgery,Low,West,9,0,8,Private,129678.16
+EP0348,60+,General Surgery,Low,Central,12,5,5,Self-Pay,178140.52
+EP0349,60+,Oncology,High,Central,2,1,5,Private,140580.77
+EP0350,46-60,Cardiology,Medium,Central,13,1,5,Self-Pay,206607.87
+EP0351,60+,Orthopedics,Medium,North,8,0,1,Public,130054.65
+EP0352,18-30,Oncology,High,West,15,5,5,Private,321349.85
+EP0353,18-30,Cardiology,High,Central,9,5,6,Self-Pay,251203.43
+EP0354,60+,Oncology,High,North,10,0,1,Self-Pay,193924.48
+EP0355,60+,General Surgery,High,South,14,5,7,Private,269647.17
+EP0356,46-60,Cardiology,Medium,South,10,5,1,Private,224415.66
+EP0357,31-45,Oncology,High,Central,9,2,2,Public,217744.56
+EP0358,60+,Oncology,Medium,South,14,2,2,Self-Pay,233219.59
+EP0359,18-30,Orthopedics,High,West,10,0,5,Public,215156.0
+EP0360,46-60,Oncology,High,South,14,3,7,Public,312580.54
+EP0361,60+,Cardiology,High,South,7,1,1,Public,205875.82
+EP0362,18-30,Cardiology,Medium,West,15,2,1,Private,239464.04
+EP0363,18-30,Orthopedics,Low,Central,9,1,1,Public,134307.76
+EP0364,31-45,Cardiology,Medium,Central,9,4,6,Private,190892.92
+EP0365,46-60,General Surgery,High,West,14,0,2,Private,251477.99
+EP0366,46-60,Cardiology,High,West,3,3,1,Public,166659.62
+EP0367,31-45,Cardiology,Low,West,4,4,6,Public,180795.05
+EP0368,31-45,Oncology,Low,South,2,4,2,Self-Pay,155305.29
+EP0369,46-60,Oncology,Low,West,10,5,6,Public,232979.46
+EP0370,46-60,Cardiology,High,North,3,4,8,Self-Pay,212100.35
+EP0371,60+,Orthopedics,High,South,11,0,2,Public,207013.36
+EP0372,60+,Oncology,Low,Central,11,2,9,Public,200241.32
+EP0373,31-45,Orthopedics,Medium,Central,5,0,8,Public,127021.63
+EP0374,60+,Cardiology,High,Central,5,2,1,Public,164265.38
+EP0375,18-30,Cardiology,High,South,6,4,7,Self-Pay,248823.79
+EP0376,60+,General Surgery,Medium,North,13,4,6,Self-Pay,235557.19
+EP0377,60+,Oncology,Medium,West,7,3,6,Public,186748.97
+EP0378,18-30,Cardiology,Medium,West,7,2,6,Public,216310.1
+EP0379,31-45,General Surgery,Medium,Central,1,4,6,Self-Pay,110059.22
+EP0380,18-30,Oncology,Medium,Central,14,5,7,Private,236976.42
+EP0381,60+,Cardiology,Medium,South,2,1,3,Private,113301.32
+EP0382,31-45,Cardiology,High,North,12,3,6,Private,259210.19
+EP0383,60+,Oncology,Medium,West,9,0,3,Self-Pay,169793.38
+EP0384,18-30,Oncology,High,South,10,3,7,Self-Pay,254340.88
+EP0385,18-30,Oncology,Low,West,2,1,7,Private,123412.4
+EP0386,60+,Cardiology,Medium,Central,6,2,8,Private,163661.47
+EP0387,46-60,Cardiology,Low,West,11,0,2,Public,165543.24
+EP0388,46-60,General Surgery,Low,North,11,0,9,Self-Pay,165014.37
+EP0389,18-30,Orthopedics,High,North,1,2,5,Self-Pay,173377.79
+EP0390,18-30,Oncology,High,Central,3,3,9,Private,211295.34
+EP0391,46-60,Cardiology,Low,North,2,4,5,Private,133480.59
+EP0392,46-60,Cardiology,Medium,North,3,3,7,Self-Pay,138825.82
+EP0393,60+,Oncology,High,South,5,1,9,Public,194920.23
+EP0394,60+,Orthopedics,Low,West,11,5,4,Private,220937.76
+EP0395,46-60,Oncology,Medium,Central,10,4,2,Self-Pay,211125.05
+EP0396,60+,Orthopedics,High,Central,6,3,9,Self-Pay,191099.55
+EP0397,60+,Cardiology,Medium,Central,9,5,2,Public,176211.16
+EP0398,31-45,Orthopedics,Low,Central,12,5,3,Public,172934.19
+EP0399,60+,General Surgery,Medium,Central,11,2,2,Private,161596.33
+EP0400,18-30,Cardiology,High,North,15,1,3,Private,254838.73
+EP0401,60+,General Surgery,Medium,South,15,1,6,Private,221390.38
+EP0402,60+,Oncology,Low,Central,10,1,3,Self-Pay,151095.75
+EP0403,46-60,Oncology,High,South,12,4,8,Private,292751.57
+EP0404,18-30,Oncology,Low,South,12,0,6,Self-Pay,201663.86
+EP0405,60+,Orthopedics,High,North,13,4,7,Private,242338.86
+EP0406,60+,Cardiology,Low,Central,4,3,1,Public,124309.44
+EP0407,31-45,Oncology,High,North,7,5,3,Public,242229.25
+EP0408,60+,Oncology,Medium,Central,6,5,3,Self-Pay,195053.12
+EP0409,60+,Cardiology,Medium,North,2,0,2,Public,117391.28
+EP0410,31-45,Oncology,Low,South,10,3,7,Self-Pay,198284.28
+EP0411,46-60,General Surgery,Medium,Central,11,0,9,Self-Pay,152911.98
+EP0412,60+,Cardiology,High,West,11,5,4,Public,255851.29
+EP0413,31-45,Cardiology,High,South,11,4,5,Self-Pay,277799.9
+EP0414,18-30,Cardiology,Medium,West,15,1,3,Public,231727.29
+EP0415,46-60,General Surgery,Medium,South,15,5,9,Private,274382.15
+EP0416,18-30,Cardiology,High,North,8,2,4,Private,211207.2
+EP0417,18-30,General Surgery,High,Central,7,1,5,Public,177972.03
+EP0418,31-45,Cardiology,Medium,South,15,5,1,Public,244760.89
+EP0419,60+,Orthopedics,Medium,North,15,4,2,Public,198122.52
+EP0420,31-45,Oncology,Medium,Central,7,0,9,Public,161865.83
+EP0421,31-45,Orthopedics,Medium,Central,14,1,2,Private,173199.82
+EP0422,31-45,Oncology,Low,South,15,4,5,Self-Pay,234910.14
+EP0423,31-45,General Surgery,Medium,Central,8,3,8,Self-Pay,174777.26
+EP0424,46-60,Orthopedics,Medium,South,12,2,3,Private,214418.96
+EP0425,60+,Cardiology,High,Central,12,1,6,Self-Pay,223265.06
+EP0426,18-30,Oncology,Low,West,13,0,4,Private,192734.77
+EP0427,18-30,Oncology,Medium,North,14,3,7,Self-Pay,249692.5
+EP0428,60+,Orthopedics,Medium,West,11,4,3,Public,210664.89
+EP0429,18-30,General Surgery,Medium,South,1,2,6,Public,123791.15
+EP0430,60+,Orthopedics,Low,West,15,0,9,Public,182777.54
+EP0431,18-30,General Surgery,Medium,South,13,4,1,Private,197683.06
+EP0432,31-45,General Surgery,Medium,Central,1,4,3,Private,105504.87
+EP0433,18-30,Oncology,Medium,Central,8,1,2,Self-Pay,167496.27
+EP0434,60+,Orthopedics,Medium,South,4,1,8,Self-Pay,141970.12
+EP0435,60+,Orthopedics,Medium,West,5,0,7,Self-Pay,160074.68
+EP0436,60+,General Surgery,High,Central,8,5,2,Private,211639.72
+EP0437,60+,Orthopedics,Medium,North,5,5,6,Self-Pay,171286.88
+EP0438,60+,Cardiology,High,Central,10,4,3,Public,236101.59
+EP0439,46-60,Cardiology,Medium,North,4,1,8,Self-Pay,146301.52
+EP0440,46-60,Orthopedics,Low,West,12,2,3,Public,187953.17
+EP0441,18-30,Orthopedics,Low,North,6,2,9,Private,155481.27
+EP0442,60+,General Surgery,Medium,North,13,4,1,Public,216416.58
+EP0443,18-30,Cardiology,High,North,15,1,5,Public,260544.26
+EP0444,60+,Cardiology,High,North,12,0,3,Public,241141.48
+EP0445,60+,Oncology,High,Central,5,0,6,Private,182795.77
+EP0446,46-60,General Surgery,Medium,North,14,0,2,Private,175500.63
+EP0447,46-60,Oncology,Medium,Central,7,2,9,Private,177369.83
+EP0448,31-45,Cardiology,Low,North,14,1,6,Private,186824.29
+EP0449,46-60,General Surgery,Medium,South,10,1,7,Self-Pay,180318.6
+EP0450,31-45,Orthopedics,Medium,West,7,2,5,Private,174859.09
+EP0451,31-45,General Surgery,Low,North,13,0,9,Public,167289.91
+EP0452,31-45,Orthopedics,Low,South,4,0,1,Private,99288.95
+EP0453,31-45,Orthopedics,Medium,North,12,4,5,Self-Pay,220699.22
+EP0454,31-45,General Surgery,High,North,13,5,6,Self-Pay,288219.54
+EP0455,18-30,Orthopedics,High,North,5,3,7,Self-Pay,195624.42
+EP0456,46-60,Oncology,High,South,13,5,4,Public,307027.52
+EP0457,31-45,Cardiology,Medium,West,3,1,1,Private,130667.68
+EP0458,60+,Orthopedics,Medium,South,15,1,8,Private,196142.33
+EP0459,46-60,Oncology,Medium,West,4,1,4,Private,158678.33
+EP0460,46-60,Orthopedics,High,North,15,5,3,Public,269562.04
+EP0461,31-45,Cardiology,Low,Central,14,3,7,Public,199698.13
+EP0462,18-30,Oncology,Medium,North,4,4,2,Self-Pay,174643.17
+EP0463,31-45,Cardiology,High,West,3,5,8,Self-Pay,239799.29
+EP0464,18-30,Cardiology,Medium,South,13,3,6,Private,230517.85
+EP0465,60+,Oncology,Medium,North,10,0,7,Public,186838.89
+EP0466,46-60,Oncology,Medium,South,5,0,5,Public,165208.32
+EP0467,60+,Oncology,Low,South,5,1,9,Private,145971.3
+EP0468,18-30,General Surgery,Medium,South,11,2,5,Private,164978.56
+EP0469,18-30,Oncology,Medium,North,7,1,5,Self-Pay,176844.38
+EP0470,60+,Oncology,Low,South,4,2,3,Self-Pay,154530.18
+EP0471,18-30,Oncology,Low,South,13,3,1,Self-Pay,219950.17
+EP0472,60+,Oncology,High,North,4,0,2,Private,175985.81
+EP0473,46-60,Orthopedics,Medium,South,9,5,8,Private,237327.74
+EP0474,60+,General Surgery,Medium,North,6,2,1,Self-Pay,147444.21
+EP0475,46-60,Cardiology,Medium,West,15,3,7,Self-Pay,257079.03
+EP0476,60+,Oncology,High,West,4,0,5,Public,196745.26
+EP0477,18-30,Orthopedics,Medium,West,2,5,3,Public,165060.52
+EP0478,60+,Orthopedics,Medium,South,6,2,7,Self-Pay,166398.99
+EP0479,18-30,Orthopedics,High,Central,2,1,9,Self-Pay,168110.97
+EP0480,60+,Cardiology,High,Central,5,1,2,Public,164674.31
+EP0481,60+,Oncology,Low,South,6,1,8,Self-Pay,154156.65
+EP0482,31-45,General Surgery,High,Central,4,3,9,Public,144401.5
+EP0483,18-30,General Surgery,Medium,North,14,1,3,Public,176720.35
+EP0484,31-45,Orthopedics,Medium,Central,13,4,2,Public,184714.99
+EP0485,18-30,Cardiology,Low,South,3,0,7,Private,113755.25
+EP0486,31-45,Cardiology,Low,South,7,3,5,Private,152955.73
+EP0487,46-60,Cardiology,High,North,2,5,5,Self-Pay,213044.22
+EP0488,60+,General Surgery,Medium,West,13,1,5,Public,209951.25
+EP0489,18-30,Orthopedics,Medium,South,11,0,4,Private,174906.12
+EP0490,18-30,Oncology,High,North,14,2,5,Self-Pay,259811.79
+EP0491,60+,General Surgery,High,Central,6,1,4,Self-Pay,161436.8
+EP0492,18-30,Orthopedics,Low,Central,13,0,6,Self-Pay,177221.7
+EP0493,18-30,Orthopedics,Medium,North,4,4,4,Self-Pay,177749.77
+EP0494,31-45,Oncology,Low,North,6,2,2,Self-Pay,131087.06
+EP0495,18-30,Oncology,High,South,4,4,9,Public,222921.83
+EP0496,46-60,Oncology,Medium,Central,4,5,2,Self-Pay,150605.56
+EP0497,46-60,Cardiology,High,North,15,0,9,Public,245556.25
+EP0498,60+,Oncology,Low,Central,4,4,6,Private,155019.11
+EP0499,18-30,Orthopedics,Low,North,9,5,9,Self-Pay,188799.67
+EP0500,60+,Oncology,Medium,Central,7,0,9,Private,152935.96
+EP0501,46-60,Orthopedics,Medium,West,3,0,3,Public,129769.32
+EP0502,18-30,General Surgery,Low,South,3,4,1,Public,121721.12
+EP0503,18-30,Cardiology,High,Central,6,0,1,Private,141043.57
+EP0504,60+,General Surgery,Low,West,6,1,3,Self-Pay,127355.7
+EP0505,46-60,General Surgery,Medium,Central,4,0,5,Self-Pay,109572.42
+EP0506,18-30,Orthopedics,High,Central,15,3,3,Private,248339.16
+EP0507,60+,General Surgery,Medium,West,15,5,9,Private,257654.31
+EP0508,46-60,Orthopedics,High,Central,9,0,9,Private,188752.35
+EP0509,60+,Oncology,Low,Central,4,3,3,Self-Pay,111827.34
+EP0510,31-45,Oncology,Medium,South,9,0,3,Self-Pay,190723.84
+EP0511,18-30,Orthopedics,Low,West,4,0,5,Self-Pay,95537.88
+EP0512,31-45,Oncology,Low,West,2,4,2,Private,137902.45
+EP0513,46-60,Cardiology,High,North,2,1,6,Self-Pay,158950.3
+EP0514,31-45,General Surgery,Low,Central,5,5,7,Public,161604.81
+EP0515,31-45,Cardiology,Medium,South,4,1,9,Private,151575.55
+EP0516,46-60,General Surgery,Medium,Central,7,2,6,Self-Pay,154807.12
+EP0517,60+,Oncology,Medium,Central,14,4,3,Private,229212.09
+EP0518,31-45,Cardiology,High,North,11,4,5,Public,249250.68
+EP0519,60+,Oncology,Low,Central,5,1,4,Public,114375.2
+EP0520,31-45,General Surgery,Medium,South,6,4,5,Private,163253.73
+EP0521,60+,Orthopedics,High,South,10,1,8,Private,227586.46
+EP0522,46-60,Orthopedics,Medium,North,4,4,8,Public,176780.85
+EP0523,31-45,Cardiology,High,Central,13,0,6,Private,213848.1
+EP0524,46-60,Oncology,Low,South,12,1,1,Public,178139.06
+EP0525,31-45,Oncology,Medium,Central,2,1,8,Public,126426.14
+EP0526,46-60,Cardiology,Medium,Central,13,3,8,Self-Pay,202171.49
+EP0527,46-60,Orthopedics,High,Central,10,4,2,Private,200667.71
+EP0528,31-45,General Surgery,High,North,9,4,4,Private,232716.35
+EP0529,31-45,Cardiology,Medium,Central,10,1,2,Self-Pay,157653.93
+EP0530,31-45,General Surgery,Medium,South,15,0,4,Public,187916.69
+EP0531,18-30,Orthopedics,Low,Central,7,0,7,Private,110000.65
+EP0532,60+,Oncology,Medium,South,4,5,9,Self-Pay,207317.72
+EP0533,18-30,Orthopedics,Medium,Central,3,0,8,Self-Pay,118952.89
+EP0534,18-30,Cardiology,High,South,10,4,9,Private,266877.43
+EP0535,46-60,Oncology,Medium,South,14,3,8,Self-Pay,263128.88
+EP0536,31-45,Cardiology,Medium,Central,15,1,2,Public,213518.5
+EP0537,60+,Cardiology,Low,Central,3,2,7,Self-Pay,110164.03
+EP0538,46-60,Orthopedics,Low,South,9,3,2,Public,157686.38
+EP0539,18-30,Cardiology,Low,West,5,2,2,Public,146267.72
+EP0540,31-45,Orthopedics,Medium,North,13,3,4,Private,230187.55
+EP0541,46-60,Oncology,High,West,15,0,1,Self-Pay,249592.28
+EP0542,31-45,Orthopedics,Medium,West,3,4,5,Public,144040.35
+EP0543,46-60,Oncology,Medium,Central,15,2,6,Public,225492.72
+EP0544,31-45,Orthopedics,Low,North,5,3,9,Self-Pay,146713.48
+EP0545,18-30,General Surgery,High,West,2,4,8,Public,202752.03
+EP0546,60+,General Surgery,High,Central,11,2,2,Self-Pay,201070.72
+EP0547,18-30,Cardiology,Low,West,4,1,1,Private,117467.44
+EP0548,60+,Orthopedics,High,West,10,3,2,Public,250640.58
+EP0549,31-45,Orthopedics,Medium,Central,2,1,7,Public,106327.79
+EP0550,46-60,Oncology,Low,Central,2,0,4,Self-Pay,100538.97
+EP0551,18-30,Cardiology,Medium,Central,12,1,5,Self-Pay,169911.51
+EP0552,60+,Orthopedics,Medium,North,8,1,7,Self-Pay,165274.46
+EP0553,18-30,Cardiology,Low,West,1,5,3,Self-Pay,125066.42
+EP0554,60+,General Surgery,High,Central,14,3,2,Public,209609.88
+EP0555,18-30,Orthopedics,High,South,7,0,7,Private,214273.42
+EP0556,60+,Orthopedics,Medium,West,5,1,5,Private,126455.55
+EP0557,60+,Cardiology,Medium,South,15,4,1,Private,244920.18
+EP0558,31-45,Orthopedics,Medium,North,11,2,1,Private,190286.58
+EP0559,60+,Cardiology,Medium,Central,8,1,9,Self-Pay,195156.27
+EP0560,31-45,Orthopedics,Medium,South,1,0,5,Public,107404.9
+EP0561,60+,Oncology,Low,North,11,1,1,Public,173450.64
+EP0562,46-60,Cardiology,Medium,Central,7,2,7,Public,166476.22
+EP0563,46-60,Orthopedics,High,South,5,0,9,Self-Pay,197486.81
+EP0564,46-60,General Surgery,Medium,South,4,3,1,Public,140140.44
+EP0565,60+,Orthopedics,Low,North,7,0,4,Self-Pay,112438.95
+EP0566,31-45,General Surgery,High,Central,10,3,3,Public,212886.14
+EP0567,31-45,General Surgery,Low,Central,15,0,5,Private,149453.71
+EP0568,60+,Oncology,Medium,South,2,2,7,Self-Pay,141538.05
+EP0569,46-60,Cardiology,Low,South,12,2,8,Public,183576.11
+EP0570,46-60,Orthopedics,Medium,South,15,0,2,Private,196387.18
+EP0571,31-45,Oncology,High,Central,1,1,7,Private,164236.5
+EP0572,46-60,Orthopedics,Medium,North,1,2,1,Private,121627.55
+EP0573,18-30,General Surgery,Low,North,11,3,7,Self-Pay,181569.8
+EP0574,31-45,Cardiology,High,Central,12,3,8,Self-Pay,245958.21
+EP0575,46-60,Orthopedics,High,West,1,4,2,Public,193263.13
+EP0576,31-45,Orthopedics,High,North,15,5,9,Private,297152.85
+EP0577,18-30,General Surgery,Low,South,12,5,1,Public,175474.17
+EP0578,31-45,Orthopedics,Medium,West,5,5,6,Public,174523.57
+EP0579,31-45,Orthopedics,High,West,10,3,1,Private,250519.25
+EP0580,31-45,General Surgery,High,North,7,4,3,Public,177177.24
+EP0581,31-45,Oncology,Low,West,2,5,6,Self-Pay,167791.11
+EP0582,18-30,General Surgery,Low,West,10,5,3,Public,222656.52
+EP0583,60+,Oncology,Medium,North,8,0,8,Private,185870.8
+EP0584,31-45,Cardiology,High,North,4,0,5,Self-Pay,168677.49
+EP0585,31-45,Oncology,Medium,West,12,0,2,Self-Pay,184486.46
+EP0586,46-60,Oncology,Medium,South,3,1,4,Public,168928.45
+EP0587,31-45,Cardiology,Low,Central,10,5,9,Public,212065.93
+EP0588,46-60,Oncology,Medium,West,11,1,4,Self-Pay,221542.56
+EP0589,60+,General Surgery,High,West,8,4,8,Public,239193.28
+EP0590,18-30,Oncology,Medium,South,2,3,5,Private,172064.15
+EP0591,18-30,Cardiology,High,West,11,5,1,Public,273066.55
+EP0592,60+,General Surgery,High,West,11,3,7,Public,236720.87
+EP0593,18-30,Cardiology,Low,Central,13,0,3,Self-Pay,168476.02
+EP0594,60+,Cardiology,Medium,Central,3,5,8,Public,168892.1
+EP0595,60+,Orthopedics,Medium,Central,12,2,3,Public,184763.33
+EP0596,60+,Orthopedics,High,North,3,1,1,Public,150826.52
+EP0597,18-30,Cardiology,Medium,North,10,1,5,Private,190761.83
+EP0598,46-60,Cardiology,Medium,Central,11,5,2,Public,206326.09
+EP0599,60+,Cardiology,High,Central,1,0,4,Private,135389.4
+EP0600,31-45,Orthopedics,Medium,North,6,1,1,Private,135899.88
+EP0601,18-30,Orthopedics,High,South,2,0,9,Private,198490.44
+EP0602,60+,Oncology,Medium,West,1,4,6,Private,185003.88
+EP0603,60+,Oncology,Low,West,2,3,8,Self-Pay,186282.7
+EP0604,31-45,Cardiology,Medium,Central,12,2,4,Private,190902.77
+EP0605,46-60,General Surgery,High,South,6,3,9,Public,207411.3
+EP0606,46-60,General Surgery,Medium,North,14,3,2,Private,190149.64
+EP0607,46-60,Orthopedics,High,Central,4,4,9,Public,213738.77
+EP0608,60+,Orthopedics,High,South,6,1,5,Private,180097.78
+EP0609,60+,Orthopedics,Medium,South,12,2,6,Self-Pay,230034.73
+EP0610,60+,Cardiology,High,South,9,1,3,Private,206205.74
+EP0611,18-30,General Surgery,Low,North,13,5,4,Private,209899.92
+EP0612,31-45,Oncology,Low,North,10,3,6,Self-Pay,177467.91
+EP0613,60+,Cardiology,Low,West,12,5,7,Private,231021.53
+EP0614,31-45,Oncology,High,West,10,0,1,Public,227389.98
+EP0615,31-45,Oncology,Medium,South,8,3,7,Private,207310.11
+EP0616,46-60,Cardiology,Low,South,1,1,1,Private,90928.08
+EP0617,18-30,Oncology,Medium,North,13,3,5,Private,234545.46
+EP0618,60+,General Surgery,Medium,West,8,0,6,Self-Pay,161483.2
+EP0619,46-60,Oncology,Low,South,9,4,2,Private,170398.98
+EP0620,46-60,General Surgery,High,West,6,5,9,Private,230719.96
+EP0621,60+,General Surgery,High,West,10,5,6,Public,273805.64
+EP0622,31-45,General Surgery,Medium,South,15,1,7,Private,218429.76
+EP0623,46-60,Orthopedics,High,North,5,3,8,Private,219915.44
+EP0624,31-45,Oncology,Medium,South,6,1,1,Private,172065.47
+EP0625,18-30,Cardiology,High,South,13,4,8,Private,278757.82
+EP0626,31-45,Cardiology,Medium,West,6,3,4,Public,193080.77
+EP0627,18-30,Oncology,Medium,South,9,3,8,Public,225762.31
+EP0628,31-45,Orthopedics,Low,North,4,1,6,Self-Pay,140616.74
+EP0629,46-60,Orthopedics,High,South,2,1,9,Private,182665.97
+EP0630,46-60,General Surgery,Medium,North,11,0,4,Self-Pay,164500.41
+EP0631,18-30,Oncology,Low,North,11,4,2,Self-Pay,210533.09
+EP0632,60+,Oncology,Low,West,9,0,2,Private,164901.15
+EP0633,18-30,Cardiology,Medium,Central,2,5,5,Public,160801.61
+EP0634,18-30,Oncology,Medium,Central,10,3,9,Public,206304.48
+EP0635,31-45,Orthopedics,High,West,9,1,3,Private,219175.67
+EP0636,31-45,Oncology,High,South,2,3,8,Private,224181.6
+EP0637,18-30,Cardiology,Low,West,12,3,4,Public,219723.94
+EP0638,46-60,General Surgery,High,North,8,2,6,Private,211069.4
+EP0639,31-45,Cardiology,Low,Central,9,5,6,Private,201596.76
+EP0640,60+,Cardiology,High,West,12,2,3,Private,270499.71
+EP0641,31-45,General Surgery,High,South,10,3,5,Public,236582.21
+EP0642,31-45,Cardiology,Medium,West,9,1,3,Self-Pay,170276.07
+EP0643,60+,Cardiology,High,Central,10,3,1,Self-Pay,200780.78
+EP0644,18-30,Oncology,Medium,West,9,5,7,Private,245422.39
+EP0645,60+,Oncology,Medium,West,2,2,4,Public,156961.04
+EP0646,18-30,General Surgery,High,Central,4,1,7,Private,169276.02
+EP0647,18-30,Oncology,Medium,North,7,3,3,Public,155643.52
+EP0648,18-30,Oncology,Medium,North,12,4,5,Private,226821.52
+EP0649,60+,Cardiology,Medium,Central,2,5,5,Public,153169.35
+EP0650,18-30,Orthopedics,High,West,1,5,2,Public,179512.71
+EP0651,46-60,Oncology,Medium,Central,3,4,2,Self-Pay,145922.71
+EP0652,60+,Orthopedics,Low,North,12,3,4,Private,177610.05
+EP0653,46-60,Oncology,High,South,4,5,4,Self-Pay,224970.09
+EP0654,18-30,Oncology,High,West,8,1,4,Self-Pay,221880.91
+EP0655,31-45,General Surgery,Low,North,6,3,6,Public,152438.79
+EP0656,18-30,General Surgery,Low,West,11,3,2,Private,178146.82
+EP0657,46-60,General Surgery,Low,Central,2,2,6,Public,100167.32
+EP0658,46-60,Orthopedics,Medium,South,15,5,7,Public,262790.53
+EP0659,60+,Cardiology,Medium,Central,9,5,3,Public,208133.26
+EP0660,31-45,Oncology,High,South,14,4,8,Private,320413.58
+EP0661,60+,Oncology,Medium,West,2,2,2,Private,157832.45
+EP0662,46-60,Oncology,Medium,West,13,2,8,Public,242275.03
+EP0663,18-30,Orthopedics,Medium,Central,15,5,5,Private,224695.55
+EP0664,31-45,General Surgery,High,South,12,3,2,Public,247897.56
+EP0665,18-30,Cardiology,Medium,South,5,2,7,Private,165159.2
+EP0666,18-30,Orthopedics,High,West,12,4,2,Private,247887.71
+EP0667,31-45,General Surgery,Medium,Central,4,2,6,Self-Pay,117567.78
+EP0668,60+,Orthopedics,Low,South,13,4,3,Public,223672.87
+EP0669,18-30,Cardiology,Medium,West,7,2,9,Self-Pay,190229.56
+EP0670,46-60,General Surgery,Medium,North,8,4,3,Self-Pay,177271.86
+EP0671,18-30,Orthopedics,Medium,Central,5,2,3,Public,125611.74
+EP0672,31-45,Cardiology,Low,North,10,2,5,Public,182501.11
+EP0673,31-45,Oncology,Low,Central,14,1,7,Private,198941.59
+EP0674,31-45,Cardiology,High,West,14,4,8,Public,289155.78
+EP0675,60+,Oncology,Low,South,5,4,7,Self-Pay,183536.38
+EP0676,18-30,Orthopedics,High,South,2,4,9,Self-Pay,183088.96
+EP0677,60+,General Surgery,Medium,South,8,0,5,Public,138391.19
+EP0678,60+,General Surgery,Medium,Central,14,2,3,Self-Pay,181362.79
+EP0679,31-45,Orthopedics,Medium,West,2,4,6,Private,182012.39
+EP0680,31-45,General Surgery,Medium,North,10,5,5,Self-Pay,206314.95
+EP0681,60+,General Surgery,Medium,West,12,0,4,Private,166744.97
+EP0682,18-30,Oncology,Low,North,6,1,2,Self-Pay,134433.48
+EP0683,46-60,Orthopedics,Low,Central,8,4,7,Private,171590.36
+EP0684,60+,Cardiology,Medium,Central,6,4,5,Private,163457.8
+EP0685,18-30,Oncology,Medium,North,4,0,4,Public,154643.74
+EP0686,31-45,Orthopedics,High,North,13,2,8,Private,244823.38
+EP0687,31-45,Oncology,High,North,4,5,9,Public,230396.17
+EP0688,18-30,Cardiology,High,West,6,1,9,Self-Pay,213182.96
+EP0689,46-60,Cardiology,High,North,14,4,3,Self-Pay,255464.59
+EP0690,31-45,Orthopedics,Medium,Central,15,2,3,Self-Pay,171929.08
+EP0691,31-45,Cardiology,Medium,Central,13,5,5,Private,226009.58
+EP0692,31-45,Oncology,High,South,4,5,5,Self-Pay,238312.43
+EP0693,18-30,Cardiology,Medium,North,8,1,2,Self-Pay,166157.54
+EP0694,60+,Oncology,Medium,West,9,3,1,Public,209400.31
+EP0695,31-45,Oncology,Low,West,1,5,8,Public,196426.04
+EP0696,60+,Cardiology,Medium,West,13,3,3,Self-Pay,236620.91
+EP0697,46-60,Orthopedics,Medium,South,4,5,1,Self-Pay,149802.45
+EP0698,31-45,General Surgery,High,Central,4,1,1,Private,124061.02
+EP0699,31-45,Cardiology,Medium,West,2,0,2,Private,118453.66
+EP0700,46-60,Oncology,Medium,Central,6,1,6,Self-Pay,152774.88
+EP0701,31-45,Oncology,High,South,3,1,6,Public,179578.24
+EP0702,60+,Cardiology,Low,North,7,0,3,Self-Pay,126733.82
+EP0703,18-30,Orthopedics,Medium,North,13,0,4,Private,182529.31
+EP0704,60+,Orthopedics,Low,North,11,2,2,Public,180608.32
+EP0705,18-30,Oncology,High,West,11,5,2,Public,278231.92
+EP0706,18-30,Oncology,High,North,5,2,7,Private,208827.27
+EP0707,60+,Orthopedics,Medium,West,4,0,1,Self-Pay,138136.4
+EP0708,60+,General Surgery,High,South,5,3,7,Self-Pay,202183.03
+EP0709,60+,Cardiology,Medium,South,8,3,1,Self-Pay,175416.54
+EP0710,60+,Oncology,High,West,3,1,6,Private,190948.21
+EP0711,46-60,Oncology,High,Central,14,4,3,Public,249930.09
+EP0712,31-45,Orthopedics,High,North,7,1,8,Private,200187.27
+EP0713,18-30,Cardiology,Low,North,15,1,6,Self-Pay,213793.92
+EP0714,60+,Orthopedics,High,North,14,4,2,Private,280930.82
+EP0715,60+,Cardiology,High,West,6,5,8,Public,239764.62
+EP0716,60+,Cardiology,Medium,South,12,0,5,Private,206989.41
+EP0717,46-60,Cardiology,High,North,1,3,8,Self-Pay,189351.75
+EP0718,60+,Oncology,Medium,South,13,1,8,Public,230376.84
+EP0719,60+,General Surgery,High,North,7,4,6,Private,207211.94
+EP0720,60+,Orthopedics,Low,North,14,2,2,Private,159468.82
+EP0721,31-45,General Surgery,High,West,13,1,8,Public,253180.98
+EP0722,46-60,Orthopedics,Medium,Central,7,3,6,Public,146673.72
+EP0723,60+,Cardiology,Low,West,14,0,6,Self-Pay,187671.65
+EP0724,18-30,Oncology,Low,North,15,1,8,Public,222635.82
+EP0725,18-30,General Surgery,Low,North,12,1,1,Self-Pay,123460.37
+EP0726,18-30,Oncology,Medium,Central,1,5,2,Private,135650.47
+EP0727,46-60,Orthopedics,Medium,South,9,4,9,Self-Pay,229663.95
+EP0728,46-60,Oncology,Medium,South,6,2,8,Private,194104.71
+EP0729,18-30,Oncology,Medium,North,15,2,7,Public,238293.58
+EP0730,60+,General Surgery,Medium,South,12,0,7,Private,181271.95
+EP0731,46-60,Cardiology,High,North,2,3,5,Public,194333.72
+EP0732,18-30,Oncology,Low,Central,5,0,2,Private,125997.21
+EP0733,18-30,Cardiology,High,Central,13,1,6,Private,215150.78
+EP0734,60+,Orthopedics,High,North,11,1,3,Private,201541.94
+EP0735,31-45,Oncology,Medium,Central,4,2,4,Private,156300.12
+EP0736,46-60,General Surgery,Medium,West,7,3,2,Self-Pay,171559.95
+EP0737,60+,Orthopedics,High,West,8,4,2,Private,217322.37
+EP0738,18-30,Orthopedics,Low,Central,11,3,8,Self-Pay,161652.27
+EP0739,18-30,General Surgery,Low,North,14,1,8,Public,175875.03
+EP0740,60+,Oncology,Low,North,15,4,6,Public,241662.91
+EP0741,46-60,Oncology,High,Central,11,3,5,Self-Pay,241623.16
+EP0742,31-45,Orthopedics,Low,South,1,3,8,Public,105208.11
+EP0743,31-45,Oncology,Medium,West,5,4,4,Public,200026.93
+EP0744,18-30,Cardiology,High,South,15,1,4,Private,256271.55
+EP0745,46-60,General Surgery,High,North,3,3,5,Private,157724.19
+EP0746,31-45,Cardiology,Medium,North,1,4,1,Private,140268.05
+EP0747,46-60,Oncology,Low,South,12,5,1,Self-Pay,223204.08
+EP0748,46-60,Orthopedics,High,Central,3,5,2,Self-Pay,189120.32
+EP0749,18-30,General Surgery,Medium,South,14,1,8,Public,196868.38
+EP0750,31-45,Oncology,Low,South,6,4,7,Private,190422.05
+EP0751,60+,Oncology,Low,West,14,5,9,Self-Pay,249700.9
+EP0752,18-30,Orthopedics,High,West,7,4,5,Self-Pay,231301.73
+EP0753,31-45,Orthopedics,Medium,South,8,3,2,Private,183644.13
+EP0754,31-45,Cardiology,High,South,13,1,7,Self-Pay,265296.25
+EP0755,31-45,General Surgery,High,North,11,5,8,Private,262078.01
+EP0756,31-45,General Surgery,Medium,West,4,3,7,Public,165477.51
+EP0757,31-45,Orthopedics,Medium,West,3,0,7,Public,123450.52
+EP0758,46-60,Cardiology,Medium,North,5,0,5,Public,146348.71
+EP0759,18-30,General Surgery,Medium,Central,9,1,2,Private,159924.94
+EP0760,46-60,Orthopedics,Medium,West,13,5,6,Self-Pay,246819.41
+EP0761,60+,Oncology,High,West,6,5,4,Public,274162.38
+EP0762,31-45,General Surgery,Medium,Central,15,5,2,Public,223017.68
+EP0763,18-30,Cardiology,High,West,9,4,9,Public,269354.12
+EP0764,31-45,Cardiology,Medium,West,15,3,7,Self-Pay,258855.49
+EP0765,18-30,Cardiology,Medium,Central,6,5,6,Self-Pay,185420.83
+EP0766,46-60,Oncology,Medium,Central,2,3,5,Private,157341.98
+EP0767,18-30,General Surgery,Medium,South,13,1,3,Public,190751.62
+EP0768,60+,General Surgery,High,North,5,5,4,Self-Pay,196800.03
+EP0769,60+,Oncology,Low,North,12,1,3,Private,158075.36
+EP0770,18-30,General Surgery,Medium,Central,11,5,8,Public,209566.09
+EP0771,18-30,Oncology,Low,Central,9,0,3,Self-Pay,117810.03
+EP0772,18-30,Oncology,Medium,West,8,2,7,Self-Pay,193483.24
+EP0773,18-30,Oncology,Medium,South,7,1,7,Private,182210.27
+EP0774,60+,Cardiology,Medium,South,1,5,7,Public,157911.06
+EP0775,31-45,General Surgery,High,Central,4,2,7,Public,165310.34
+EP0776,18-30,Oncology,Medium,West,12,1,2,Self-Pay,211495.74
+EP0777,18-30,General Surgery,High,West,7,4,3,Public,226772.77
+EP0778,60+,Cardiology,Medium,North,11,5,9,Private,222627.39
+EP0779,60+,Oncology,Medium,North,7,4,3,Self-Pay,190777.23
+EP0780,46-60,Orthopedics,Low,West,15,0,2,Self-Pay,181175.39
+EP0781,18-30,Cardiology,Medium,North,6,5,9,Private,207332.74
+EP0782,46-60,Orthopedics,Medium,Central,8,0,9,Self-Pay,157828.44
+EP0783,60+,General Surgery,Medium,West,11,2,4,Public,178199.94
+EP0784,60+,General Surgery,Low,North,13,1,9,Public,168263.88
+EP0785,31-45,Cardiology,Low,South,6,3,3,Self-Pay,161208.2
+EP0786,18-30,General Surgery,Medium,West,10,0,7,Private,143242.27
+EP0787,46-60,Orthopedics,High,West,3,3,7,Private,204719.22
+EP0788,60+,Oncology,Medium,South,4,3,8,Public,197327.38
+EP0789,60+,Oncology,Medium,Central,14,1,4,Private,188996.07
+EP0790,46-60,Oncology,Low,South,3,2,3,Self-Pay,130619.72
+EP0791,31-45,Cardiology,Medium,West,1,1,3,Self-Pay,142111.92
+EP0792,60+,General Surgery,Medium,Central,15,5,5,Public,227917.94
+EP0793,18-30,Orthopedics,Low,North,10,0,1,Public,137663.67
+EP0794,60+,General Surgery,Medium,North,5,3,3,Public,154451.51
+EP0795,18-30,General Surgery,Low,North,15,1,6,Private,201474.54
+EP0796,46-60,General Surgery,Low,West,1,1,3,Self-Pay,78422.41
+EP0797,18-30,Oncology,Low,South,1,1,5,Self-Pay,110473.73
+EP0798,46-60,Orthopedics,Low,Central,2,0,9,Self-Pay,102362.46
+EP0799,18-30,Orthopedics,Low,North,13,2,2,Public,173250.56
+EP0800,46-60,General Surgery,Medium,Central,4,1,2,Self-Pay,93863.78
+EP0801,18-30,Oncology,High,West,6,0,6,Private,205119.2
+EP0802,31-45,Oncology,Medium,North,8,3,6,Private,207867.95
+EP0803,18-30,Orthopedics,Medium,West,13,5,8,Self-Pay,252779.85
+EP0804,18-30,Oncology,Medium,South,3,4,2,Public,169660.3
+EP0805,31-45,Oncology,High,West,1,0,9,Self-Pay,170522.21
+EP0806,60+,Oncology,Medium,West,3,4,2,Private,196049.4
+EP0807,60+,Cardiology,Low,South,12,1,1,Private,168928.48
+EP0808,18-30,General Surgery,Medium,Central,3,1,2,Private,89961.87
+EP0809,31-45,Orthopedics,Low,South,5,0,7,Self-Pay,110338.53
+EP0810,18-30,Orthopedics,Medium,South,11,4,8,Private,236430.31
+EP0811,46-60,Cardiology,Medium,West,12,1,5,Public,219053.38
+EP0812,46-60,General Surgery,High,Central,12,3,6,Self-Pay,213977.74
+EP0813,18-30,Orthopedics,Medium,North,4,2,1,Self-Pay,131607.76
+EP0814,60+,Oncology,High,South,13,2,6,Private,280520.45
+EP0815,60+,Orthopedics,High,Central,4,1,8,Private,156551.03
+EP0816,18-30,Oncology,Low,South,9,4,3,Public,179752.53
+EP0817,18-30,Cardiology,Medium,South,7,5,1,Self-Pay,205540.45
+EP0818,46-60,Oncology,Medium,South,4,1,4,Private,149015.19
+EP0819,60+,Orthopedics,Medium,South,3,5,1,Public,164324.18
+EP0820,18-30,Orthopedics,Medium,West,6,5,8,Private,209702.32
+EP0821,46-60,Orthopedics,High,Central,3,4,5,Self-Pay,178669.51
+EP0822,60+,Cardiology,High,Central,6,5,1,Private,201386.47
+EP0823,31-45,Cardiology,Medium,Central,11,3,8,Self-Pay,195892.86
+EP0824,46-60,General Surgery,Medium,South,13,4,9,Private,219298.99
+EP0825,60+,Orthopedics,High,West,11,1,2,Self-Pay,217448.02
+EP0826,60+,Oncology,High,South,13,3,9,Public,302505.78
+EP0827,46-60,Cardiology,High,South,13,0,8,Self-Pay,268213.91
+EP0828,31-45,Orthopedics,Low,Central,12,2,7,Public,183513.19
+EP0829,46-60,Orthopedics,Medium,South,9,1,3,Self-Pay,169745.08
+EP0830,60+,Cardiology,Low,North,6,1,2,Public,144207.53
+EP0831,18-30,General Surgery,Medium,South,12,1,7,Private,186158.19
+EP0832,18-30,Cardiology,Low,North,4,3,5,Self-Pay,125447.44
+EP0833,46-60,Cardiology,Medium,South,15,0,6,Private,244250.49
+EP0834,60+,Oncology,Medium,West,5,4,4,Public,205918.7
+EP0835,18-30,Oncology,Low,West,13,0,2,Self-Pay,170759.43
+EP0836,60+,General Surgery,Medium,Central,6,3,9,Self-Pay,172208.58
+EP0837,46-60,Orthopedics,Medium,South,11,1,3,Private,173638.93
+EP0838,18-30,Cardiology,Medium,North,3,2,7,Self-Pay,144889.41
+EP0839,60+,General Surgery,Low,North,8,1,8,Self-Pay,148336.6
+EP0840,18-30,Oncology,Medium,South,4,4,2,Private,197780.49
+EP0841,46-60,Cardiology,High,North,8,5,6,Self-Pay,238551.13
+EP0842,60+,Orthopedics,Low,West,10,2,8,Private,199351.89
+EP0843,18-30,Oncology,Low,North,10,1,7,Private,190310.84
+EP0844,46-60,Oncology,Medium,Central,3,2,3,Private,130403.01
+EP0845,18-30,Oncology,High,West,10,5,1,Private,275924.12
+EP0846,18-30,General Surgery,Medium,West,7,0,6,Private,162518.63
+EP0847,31-45,Orthopedics,Medium,West,11,3,8,Public,203798.26
+EP0848,31-45,Cardiology,Medium,South,13,1,6,Public,233288.57
+EP0849,46-60,General Surgery,Medium,South,12,4,5,Private,224636.89
+EP0850,31-45,General Surgery,Low,West,9,0,8,Public,148134.69
+EP0851,46-60,General Surgery,Medium,South,4,1,2,Public,119180.35
+EP0852,31-45,Oncology,High,North,8,0,1,Self-Pay,222901.66
+EP0853,18-30,Orthopedics,Medium,South,3,4,1,Private,174375.08
+EP0854,46-60,General Surgery,High,South,7,1,4,Public,176857.24
+EP0855,46-60,Cardiology,High,West,3,5,6,Self-Pay,236771.46
+EP0856,18-30,Orthopedics,Low,Central,12,5,9,Self-Pay,222992.52
+EP0857,46-60,Cardiology,High,Central,15,4,1,Private,246579.47
+EP0858,46-60,Orthopedics,Low,Central,15,2,1,Private,175917.67
+EP0859,31-45,Cardiology,Medium,North,7,4,5,Self-Pay,205366.51
+EP0860,46-60,Oncology,Low,South,14,2,5,Private,195901.28
+EP0861,60+,General Surgery,Low,Central,11,1,5,Private,147942.66
+EP0862,18-30,Cardiology,Medium,West,10,2,6,Self-Pay,197388.82
+EP0863,31-45,Orthopedics,Medium,Central,10,1,8,Self-Pay,171307.98
+EP0864,31-45,General Surgery,Medium,Central,11,1,3,Private,166732.14
+EP0865,60+,General Surgery,Medium,South,11,3,9,Public,179649.83
+EP0866,18-30,Orthopedics,Low,South,6,1,1,Private,127590.31
+EP0867,18-30,Cardiology,Low,South,2,2,4,Public,143179.95
+EP0868,31-45,Oncology,Medium,North,11,3,9,Self-Pay,226880.39
+EP0869,46-60,Oncology,Medium,North,3,3,8,Public,181340.28
+EP0870,31-45,Cardiology,High,Central,6,1,9,Self-Pay,206523.44
+EP0871,18-30,General Surgery,Medium,South,14,4,1,Private,198724.66
+EP0872,60+,General Surgery,High,Central,4,4,9,Private,193588.44
+EP0873,31-45,General Surgery,Medium,West,6,5,3,Self-Pay,192260.19
+EP0874,18-30,General Surgery,Medium,West,1,3,9,Self-Pay,146813.44
+EP0875,31-45,Cardiology,Medium,South,10,1,1,Self-Pay,181919.47
+EP0876,46-60,General Surgery,Medium,South,12,4,1,Private,191275.05
+EP0877,31-45,Orthopedics,Medium,West,1,1,9,Private,146647.08
+EP0878,31-45,General Surgery,High,South,3,1,6,Public,161134.04
+EP0879,18-30,Oncology,Medium,North,8,3,4,Self-Pay,187873.44
+EP0880,18-30,General Surgery,High,North,8,5,7,Public,227843.69
+EP0881,18-30,Cardiology,High,South,11,3,5,Private,263140.63
+EP0882,31-45,Oncology,High,West,4,0,7,Public,180790.78
+EP0883,46-60,Cardiology,High,Central,6,4,8,Public,215215.16
+EP0884,60+,Cardiology,Medium,South,15,4,8,Private,262117.47
+EP0885,60+,Oncology,Medium,South,8,4,1,Private,223792.32
+EP0886,18-30,Cardiology,Medium,Central,7,2,8,Self-Pay,146001.31
+EP0887,18-30,Cardiology,Medium,South,11,1,6,Public,213425.09
+EP0888,31-45,General Surgery,Medium,Central,7,3,4,Private,164505.14
+EP0889,60+,Orthopedics,High,West,13,4,8,Private,266029.94
+EP0890,18-30,Cardiology,Medium,North,4,0,3,Public,107373.81
+EP0891,46-60,Cardiology,Medium,West,9,4,4,Private,239355.8
+EP0892,46-60,Cardiology,Low,North,12,5,6,Self-Pay,208387.54
+EP0893,18-30,General Surgery,Medium,Central,10,1,7,Self-Pay,193637.95
+EP0894,18-30,Orthopedics,Low,North,6,1,4,Public,100369.92
+EP0895,60+,Oncology,High,West,14,3,4,Self-Pay,298740.57
+EP0896,60+,General Surgery,Medium,North,12,2,7,Private,192499.28
+EP0897,31-45,General Surgery,Low,Central,11,3,6,Private,156001.65
+EP0898,60+,Orthopedics,Low,North,3,4,8,Private,146495.55
+EP0899,46-60,Orthopedics,Medium,South,5,5,1,Private,179847.76
+EP0900,46-60,General Surgery,Medium,West,5,0,7,Public,130238.09
+EP0901,18-30,Oncology,Medium,South,14,3,7,Self-Pay,245989.91
+EP0902,60+,General Surgery,Low,Central,5,2,7,Self-Pay,125573.12
+EP0903,31-45,Orthopedics,Medium,North,8,3,7,Private,192756.63
+EP0904,46-60,Oncology,Medium,South,9,1,8,Public,205775.0
+EP0905,46-60,Orthopedics,Medium,South,13,4,9,Private,251316.41
+EP0906,31-45,Oncology,Medium,North,9,4,9,Private,238187.3
+EP0907,31-45,Cardiology,Medium,North,13,4,2,Public,218199.22
+EP0908,46-60,Orthopedics,Low,West,6,4,7,Public,176353.16
+EP0909,46-60,Orthopedics,High,South,6,4,7,Private,220163.57
+EP0910,31-45,General Surgery,Medium,South,9,4,4,Self-Pay,199464.4
+EP0911,46-60,Orthopedics,Medium,Central,4,0,9,Private,121191.2
+EP0912,18-30,Orthopedics,Low,West,6,2,8,Self-Pay,159140.63
+EP0913,18-30,Cardiology,Medium,Central,4,4,1,Self-Pay,144294.46
+EP0914,31-45,Orthopedics,Low,South,11,2,2,Public,175404.43
+EP0915,60+,Cardiology,Medium,Central,1,5,2,Public,129754.77
+EP0916,31-45,Cardiology,High,South,7,4,8,Private,248514.03
+EP0917,31-45,Cardiology,Medium,South,14,3,1,Self-Pay,241927.59
+EP0918,60+,Cardiology,Low,Central,10,4,4,Self-Pay,181606.46
+EP0919,60+,Oncology,Low,Central,11,1,5,Private,170304.34
+EP0920,60+,General Surgery,Medium,North,12,0,9,Private,200382.74
+EP0921,18-30,Oncology,Low,North,6,3,7,Private,183463.64
+EP0922,46-60,Orthopedics,Low,North,9,3,8,Public,183606.48
+EP0923,18-30,Oncology,High,South,7,1,9,Private,239736.33
+EP0924,46-60,Oncology,Medium,Central,13,4,7,Private,242392.36
+EP0925,18-30,Orthopedics,Medium,West,7,0,5,Self-Pay,172835.22
+EP0926,46-60,Orthopedics,High,South,2,3,5,Private,176987.98
+EP0927,18-30,Orthopedics,Low,West,12,0,6,Self-Pay,182312.85
+EP0928,60+,Oncology,High,Central,11,3,5,Self-Pay,245277.85
+EP0929,31-45,Oncology,Medium,South,15,4,9,Public,276522.59
+EP0930,18-30,Orthopedics,High,West,9,5,3,Private,252953.3
+EP0931,46-60,General Surgery,Medium,West,10,3,3,Private,191804.86
+EP0932,60+,General Surgery,High,North,9,5,7,Self-Pay,228360.72
+EP0933,18-30,Cardiology,High,North,6,3,7,Public,230148.15
+EP0934,18-30,Orthopedics,Medium,North,13,2,6,Public,206665.78
+EP0935,60+,Cardiology,High,South,3,4,3,Private,205979.15
+EP0936,18-30,General Surgery,Medium,Central,1,1,7,Self-Pay,114286.43
+EP0937,31-45,Cardiology,Medium,Central,4,5,5,Private,170056.98
+EP0938,18-30,Orthopedics,Medium,North,14,1,7,Private,226532.02
+EP0939,31-45,Orthopedics,Medium,North,14,4,2,Private,217262.23
+EP0940,31-45,Orthopedics,Low,North,3,1,6,Private,93215.16
+EP0941,60+,Oncology,Medium,West,14,4,8,Self-Pay,274820.08
+EP0942,18-30,Cardiology,Medium,North,12,1,1,Public,154683.42
+EP0943,60+,General Surgery,High,West,1,5,4,Private,196594.14
+EP0944,18-30,General Surgery,High,Central,3,2,1,Private,127533.22
+EP0945,18-30,General Surgery,Medium,South,14,1,1,Private,180187.65
+EP0946,46-60,Oncology,Medium,South,14,5,8,Private,289715.34
+EP0947,18-30,Oncology,Medium,South,4,3,7,Public,186789.45
+EP0948,60+,Orthopedics,Low,South,13,4,1,Public,194073.45
+EP0949,31-45,General Surgery,Low,West,13,0,2,Public,130236.49
+EP0950,18-30,Oncology,Medium,West,15,0,4,Public,248484.7
+EP0951,46-60,Orthopedics,Medium,North,14,4,1,Private,229536.96
+EP0952,60+,General Surgery,High,West,8,2,3,Self-Pay,228793.66
+EP0953,18-30,Cardiology,Medium,North,9,1,8,Public,179143.44
+EP0954,60+,Orthopedics,Medium,North,3,2,8,Public,125646.6
+EP0955,46-60,Oncology,Medium,South,6,0,8,Private,184417.06
+EP0956,46-60,Oncology,Low,West,10,5,6,Private,227743.28
+EP0957,60+,Orthopedics,Medium,West,11,4,6,Private,234663.04
+EP0958,18-30,Orthopedics,Medium,North,15,4,5,Private,258118.98
+EP0959,31-45,Oncology,Medium,North,5,2,9,Self-Pay,186097.84
+EP0960,46-60,Cardiology,Medium,Central,6,5,4,Self-Pay,181007.59
+EP0961,18-30,General Surgery,High,Central,4,2,7,Public,164260.03
+EP0962,18-30,Cardiology,High,North,10,1,1,Self-Pay,192573.02
+EP0963,31-45,Orthopedics,Medium,Central,6,3,9,Public,176796.46
+EP0964,46-60,Cardiology,Medium,Central,7,5,7,Public,207065.03
+EP0965,46-60,Oncology,Medium,North,9,3,9,Self-Pay,225606.84
+EP0966,18-30,Orthopedics,Low,North,10,1,7,Public,140035.14
+EP0967,18-30,General Surgery,Medium,West,7,3,2,Private,162421.21
+EP0968,31-45,Oncology,Low,North,6,0,6,Public,156582.31
+EP0969,31-45,Oncology,Medium,North,1,3,4,Private,142790.96
+EP0970,46-60,General Surgery,Medium,South,2,1,3,Self-Pay,120051.04
+EP0971,60+,General Surgery,Low,West,1,3,2,Self-Pay,96686.16
+EP0972,46-60,Cardiology,High,West,9,4,6,Public,272475.05
+EP0973,18-30,Orthopedics,High,West,10,2,8,Private,240004.3
+EP0974,46-60,General Surgery,High,South,10,0,6,Public,202612.57
+EP0975,60+,General Surgery,Medium,North,9,4,9,Self-Pay,201800.58
+EP0976,31-45,Orthopedics,High,West,7,4,5,Public,221601.19
+EP0977,60+,General Surgery,Low,West,13,1,2,Public,168311.96
+EP0978,60+,General Surgery,High,Central,2,2,8,Private,118737.7
+EP0979,60+,Cardiology,Low,West,6,2,9,Self-Pay,158956.98
+EP0980,31-45,Oncology,High,North,11,5,4,Public,283546.6
+EP0981,60+,Oncology,Medium,North,4,0,6,Private,160323.16
+EP0982,60+,Oncology,High,Central,1,1,8,Public,171173.03
+EP0983,60+,Oncology,High,West,1,0,9,Private,166166.2
+EP0984,18-30,General Surgery,Low,West,12,5,5,Private,219969.3
+EP0985,60+,Orthopedics,Medium,West,5,3,6,Public,158255.2
+EP0986,31-45,Orthopedics,High,South,12,4,4,Self-Pay,269450.38
+EP0987,60+,Cardiology,Medium,West,2,0,5,Self-Pay,113805.0
+EP0988,60+,Cardiology,High,North,4,4,7,Private,206181.53
+EP0989,31-45,General Surgery,Medium,North,1,1,9,Self-Pay,99763.81
+EP0990,60+,Orthopedics,Medium,South,4,3,6,Private,161827.5
+EP0991,31-45,Orthopedics,Medium,South,11,1,6,Self-Pay,188613.59
+EP0992,60+,Oncology,Low,West,6,3,8,Public,191256.91
+EP0993,31-45,General Surgery,High,Central,10,3,4,Self-Pay,201776.38
+EP0994,60+,General Surgery,Medium,South,4,4,3,Private,132425.52
+EP0995,60+,Oncology,Medium,South,1,1,7,Private,146669.75
+EP0996,18-30,General Surgery,Medium,West,7,1,5,Self-Pay,130654.01
+EP0997,18-30,General Surgery,Medium,West,14,0,2,Public,174543.75
+EP0998,60+,Cardiology,High,South,2,1,2,Private,160273.04
+EP0999,60+,Orthopedics,High,Central,9,0,6,Private,178301.56
+EP1000,46-60,General Surgery,Medium,South,13,2,8,Private,190231.05
+EP1001,31-45,Cardiology,High,West,3,2,1,Private,200453.91
+EP1002,46-60,Orthopedics,High,West,8,2,6,Private,244026.03
+EP1003,18-30,Oncology,Medium,South,13,5,2,Public,284049.3
+EP1004,18-30,Cardiology,High,Central,8,1,2,Self-Pay,199771.82
+EP1005,18-30,Cardiology,Low,South,3,5,7,Public,159894.64
+EP1006,18-30,Orthopedics,Low,South,4,1,1,Public,98647.85
+EP1007,60+,Oncology,High,West,2,0,6,Private,176085.27
+EP1008,18-30,Cardiology,Medium,Central,4,5,7,Public,197327.65
+EP1009,60+,General Surgery,High,North,11,5,8,Private,254033.5
+EP1010,60+,General Surgery,High,Central,11,5,7,Public,249230.79
+EP1011,18-30,General Surgery,Low,South,11,3,6,Private,191817.22
+EP1012,18-30,Oncology,High,South,14,0,9,Private,274994.57
+EP1013,31-45,Cardiology,Medium,South,9,2,3,Public,171860.31
+EP1014,46-60,General Surgery,Medium,Central,2,0,6,Public,91872.98
+EP1015,18-30,Oncology,Medium,West,12,3,4,Self-Pay,243263.6
+EP1016,31-45,General Surgery,High,South,12,1,2,Self-Pay,230375.06
+EP1017,31-45,Orthopedics,Low,South,13,0,1,Self-Pay,159273.49
+EP1018,46-60,Cardiology,Medium,Central,3,5,1,Public,137496.73
+EP1019,60+,Cardiology,Medium,North,15,2,3,Public,236494.92
+EP1020,18-30,Oncology,High,North,11,2,4,Private,245129.5
+EP1021,46-60,Oncology,Medium,West,11,1,2,Self-Pay,177032.01
+EP1022,18-30,Cardiology,Low,West,15,0,1,Private,193649.81
+EP1023,31-45,General Surgery,Medium,South,4,3,4,Private,149369.26
+EP1024,31-45,General Surgery,Medium,Central,5,1,7,Private,113884.74
+EP1025,60+,Orthopedics,High,South,1,0,6,Private,144975.45
+EP1026,31-45,General Surgery,Medium,West,7,4,6,Self-Pay,193617.6
+EP1027,31-45,Oncology,Low,Central,14,2,9,Private,210481.42
+EP1028,46-60,Oncology,High,Central,10,3,2,Public,208248.12
+EP1029,18-30,General Surgery,Low,West,7,5,4,Public,182367.6
+EP1030,18-30,Oncology,High,North,9,3,5,Public,266715.97
+EP1031,46-60,Cardiology,Medium,North,4,5,1,Self-Pay,165057.79
+EP1032,60+,Cardiology,High,Central,14,3,8,Private,235081.54
+EP1033,18-30,General Surgery,Medium,South,14,2,8,Self-Pay,226533.35
+EP1034,31-45,Cardiology,Low,North,6,5,6,Private,169042.89
+EP1035,18-30,Cardiology,High,South,11,0,5,Self-Pay,234905.39
+EP1036,31-45,Orthopedics,High,North,2,5,8,Self-Pay,229466.05
+EP1037,60+,Orthopedics,High,North,12,1,3,Private,202304.31
+EP1038,46-60,Cardiology,Low,South,12,0,3,Self-Pay,159000.55
+EP1039,18-30,General Surgery,High,West,14,1,2,Private,233416.24
+EP1040,46-60,Orthopedics,High,North,4,3,5,Public,205040.14
+EP1041,18-30,Oncology,Medium,North,2,0,3,Public,167407.41
+EP1042,31-45,Oncology,High,South,10,3,3,Public,260005.02
+EP1043,46-60,Oncology,High,West,5,4,6,Self-Pay,225938.33
+EP1044,18-30,General Surgery,Medium,North,15,3,8,Public,222113.74
+EP1045,31-45,Cardiology,Low,North,7,3,2,Private,144601.64
+EP1046,46-60,Oncology,Medium,West,13,1,4,Public,236934.03
+EP1047,46-60,General Surgery,Low,North,1,5,7,Public,127642.62
+EP1048,18-30,Orthopedics,Medium,West,15,4,1,Self-Pay,230148.24
+EP1049,18-30,Cardiology,Medium,West,10,3,1,Private,196423.17
+EP1050,18-30,Orthopedics,Low,South,10,3,7,Self-Pay,179919.31
+EP1051,31-45,General Surgery,Medium,Central,7,4,7,Self-Pay,161127.7
+EP1052,18-30,Oncology,Low,West,10,4,1,Private,204768.73
+EP1053,46-60,Oncology,High,South,13,0,1,Self-Pay,243626.48
+EP1054,46-60,General Surgery,High,Central,6,1,4,Private,172818.21
+EP1055,18-30,Oncology,Low,North,6,4,5,Public,170745.47
+EP1056,18-30,Cardiology,High,Central,12,4,5,Private,239977.2
+EP1057,60+,General Surgery,Medium,West,8,2,4,Private,150684.71
+EP1058,46-60,Orthopedics,Medium,West,8,5,8,Private,218113.69
+EP1059,31-45,General Surgery,Low,West,6,4,7,Self-Pay,161199.35
+EP1060,60+,Cardiology,Medium,West,3,1,9,Private,135710.84
+EP1061,18-30,Cardiology,High,West,5,5,7,Private,243140.86
+EP1062,18-30,General Surgery,High,South,2,5,1,Private,193683.53
+EP1063,46-60,General Surgery,Low,West,15,3,7,Public,222829.67
+EP1064,18-30,Oncology,Low,South,14,3,1,Private,223441.2
+EP1065,31-45,Cardiology,Medium,North,5,3,7,Self-Pay,182414.55
+EP1066,46-60,General Surgery,Medium,West,14,3,8,Private,226565.55
+EP1067,18-30,General Surgery,Low,West,9,2,9,Private,157116.96
+EP1068,46-60,Cardiology,Medium,Central,10,4,3,Public,208762.91
+EP1069,18-30,General Surgery,High,North,1,3,4,Private,164923.67
+EP1070,18-30,Oncology,High,West,10,0,4,Self-Pay,226794.72
+EP1071,18-30,Cardiology,Medium,West,5,3,9,Private,169505.31
+EP1072,31-45,Oncology,High,North,12,4,7,Self-Pay,273713.81
+EP1073,31-45,Oncology,Medium,South,6,3,3,Public,195242.41
+EP1074,46-60,Oncology,Medium,West,14,2,5,Private,241075.88
+EP1075,18-30,Oncology,Low,Central,11,1,7,Public,176960.81
+EP1076,18-30,Cardiology,Medium,West,7,1,8,Private,200462.25
+EP1077,31-45,Oncology,High,Central,9,4,1,Self-Pay,225883.68
+EP1078,18-30,Oncology,Medium,Central,6,1,2,Public,150807.52
+EP1079,31-45,General Surgery,Medium,West,5,1,7,Private,150818.85
+EP1080,18-30,Cardiology,Medium,West,12,0,2,Self-Pay,180214.99
+EP1081,46-60,Cardiology,Low,Central,7,4,7,Public,154723.41
+EP1082,18-30,Orthopedics,High,North,13,4,9,Private,281953.93
+EP1083,18-30,Cardiology,Medium,North,1,1,2,Public,114383.61
+EP1084,60+,Cardiology,Medium,West,11,1,7,Private,211911.1
+EP1085,31-45,Orthopedics,Medium,South,14,1,4,Self-Pay,207599.43
+EP1086,18-30,Cardiology,Medium,North,5,5,2,Self-Pay,192639.53
+EP1087,18-30,Cardiology,Low,West,15,2,7,Public,232928.55
+EP1088,60+,Cardiology,Medium,North,2,3,5,Public,153885.84
+EP1089,60+,Cardiology,Low,South,4,2,1,Private,139546.38
+EP1090,31-45,Orthopedics,High,West,7,4,5,Self-Pay,253878.89
+EP1091,60+,Cardiology,High,South,5,0,3,Private,206123.1
+EP1092,46-60,Cardiology,High,West,12,3,7,Self-Pay,271926.84
+EP1093,60+,Orthopedics,Medium,South,6,0,6,Public,174112.89
+EP1094,46-60,General Surgery,Medium,North,2,5,8,Private,141278.72
+EP1095,31-45,Oncology,Low,North,3,4,5,Private,177662.97
+EP1096,31-45,General Surgery,High,South,7,5,2,Self-Pay,211352.48
+EP1097,31-45,Orthopedics,Medium,South,11,4,9,Self-Pay,228772.72
+EP1098,31-45,Oncology,Medium,South,2,0,8,Self-Pay,143582.91
+EP1099,31-45,Orthopedics,Medium,West,12,0,6,Public,182796.35
+EP1100,46-60,Orthopedics,Low,North,6,0,7,Private,121460.62
+EP1101,46-60,Cardiology,Medium,West,5,4,9,Self-Pay,192615.94
+EP1102,31-45,Oncology,Low,North,10,1,7,Public,165000.68
+EP1103,60+,Cardiology,High,Central,1,0,3,Self-Pay,133535.32
+EP1104,18-30,Oncology,Medium,West,12,5,6,Private,287028.52
+EP1105,31-45,Orthopedics,Low,North,11,3,7,Self-Pay,181631.76
+EP1106,60+,Orthopedics,Medium,North,15,4,2,Private,241872.25
+EP1107,18-30,General Surgery,Low,West,10,5,3,Public,176727.0
+EP1108,31-45,Oncology,Medium,West,11,2,4,Public,208273.29
+EP1109,31-45,Cardiology,High,North,4,2,6,Self-Pay,198766.32
+EP1110,46-60,General Surgery,Low,West,11,3,1,Private,188967.35
+EP1111,18-30,General Surgery,High,South,2,1,9,Private,164347.45
+EP1112,18-30,General Surgery,Low,West,4,0,5,Private,105944.77
+EP1113,60+,Cardiology,Low,West,1,4,7,Self-Pay,161691.49
+EP1114,46-60,General Surgery,High,West,2,5,9,Private,207136.64
+EP1115,46-60,Cardiology,Medium,North,13,0,9,Private,205535.24
+EP1116,46-60,General Surgery,Low,South,8,5,1,Private,167505.06
+EP1117,46-60,Cardiology,Medium,Central,6,4,1,Private,170300.23
+EP1118,18-30,Orthopedics,Medium,Central,2,2,3,Self-Pay,96712.3
+EP1119,18-30,Orthopedics,High,South,12,0,6,Self-Pay,230908.71
+EP1120,31-45,Orthopedics,Medium,South,15,3,2,Private,229031.82
+EP1121,31-45,Orthopedics,High,South,6,1,1,Private,170285.77
+EP1122,46-60,Orthopedics,High,North,10,3,1,Public,220022.28
+EP1123,46-60,General Surgery,Medium,Central,9,1,5,Public,131016.1
+EP1124,46-60,General Surgery,High,South,7,5,4,Private,206428.87
+EP1125,31-45,General Surgery,Medium,North,9,0,1,Private,136882.18
+EP1126,60+,Cardiology,High,Central,5,0,4,Public,173324.92
+EP1127,60+,Cardiology,Low,West,7,1,3,Public,141882.51
+EP1128,31-45,Cardiology,Medium,North,11,2,2,Private,182331.25
+EP1129,31-45,Cardiology,Medium,Central,15,4,9,Self-Pay,231336.41
+EP1130,31-45,Orthopedics,Medium,North,14,3,1,Self-Pay,217727.33
+EP1131,31-45,Orthopedics,Medium,Central,7,5,7,Private,203008.62
+EP1132,31-45,Orthopedics,High,Central,12,3,4,Private,234245.47
+EP1133,31-45,Oncology,Low,West,12,3,5,Public,236984.5
+EP1134,46-60,General Surgery,Low,North,3,5,5,Public,119188.52
+EP1135,46-60,Cardiology,High,South,7,5,1,Self-Pay,237672.84
+EP1136,46-60,Cardiology,Medium,West,1,0,6,Private,134699.29
+EP1137,46-60,Orthopedics,High,West,9,3,9,Public,233909.87
+EP1138,31-45,Cardiology,High,Central,10,4,2,Self-Pay,218099.52
+EP1139,60+,Cardiology,High,South,13,4,7,Self-Pay,300264.23
+EP1140,18-30,General Surgery,High,North,6,1,6,Self-Pay,179141.11
+EP1141,31-45,Orthopedics,Medium,South,5,5,5,Public,173218.67
+EP1142,18-30,General Surgery,Low,South,7,0,4,Public,92990.14
+EP1143,60+,Oncology,High,South,5,4,4,Private,249567.78
+EP1144,46-60,Oncology,Medium,South,10,2,6,Private,191519.39
+EP1145,60+,Oncology,Low,South,5,0,4,Self-Pay,139188.74
+EP1146,31-45,Orthopedics,Medium,Central,11,0,5,Self-Pay,152603.47
+EP1147,46-60,Cardiology,High,Central,10,4,6,Public,248564.82
+EP1148,31-45,Orthopedics,Medium,West,11,2,5,Public,191044.22
+EP1149,46-60,Orthopedics,Medium,Central,7,1,7,Private,178377.59
+EP1150,18-30,Cardiology,Medium,West,10,4,9,Private,244602.59
+EP1151,18-30,General Surgery,Low,West,15,2,7,Private,211504.83
+EP1152,18-30,Oncology,Medium,North,7,0,7,Public,161363.43
+EP1153,60+,General Surgery,Medium,South,13,2,4,Self-Pay,197199.44
+EP1154,31-45,Oncology,Low,Central,11,0,1,Private,147710.61
+EP1155,60+,Orthopedics,High,North,15,4,8,Private,306132.82
+EP1156,18-30,Oncology,Medium,Central,3,5,4,Public,174306.92
+EP1157,31-45,Orthopedics,High,West,3,4,1,Private,199725.96
+EP1158,18-30,General Surgery,High,Central,10,3,5,Self-Pay,210891.79
+EP1159,60+,Orthopedics,Low,South,12,3,8,Public,209143.33
+EP1160,60+,General Surgery,Medium,West,13,3,4,Private,197801.56
+EP1161,60+,Cardiology,Medium,West,15,4,8,Private,298866.22
+EP1162,18-30,Cardiology,High,North,3,1,8,Public,171450.14
+EP1163,31-45,Cardiology,Low,South,6,4,3,Public,164739.15
+EP1164,31-45,Orthopedics,Medium,West,12,5,9,Private,271952.79
+EP1165,18-30,Cardiology,Medium,South,15,2,3,Self-Pay,256175.5
+EP1166,31-45,Oncology,Medium,Central,6,4,1,Public,182171.45
+EP1167,18-30,General Surgery,Low,South,13,4,2,Self-Pay,184903.66
+EP1168,31-45,General Surgery,Medium,West,13,0,6,Private,190707.81
+EP1169,46-60,Oncology,High,North,3,0,2,Self-Pay,168863.61
+EP1170,46-60,Orthopedics,Medium,West,3,0,6,Private,128353.69
+EP1171,60+,Orthopedics,Medium,South,8,4,1,Private,170599.36
+EP1172,46-60,General Surgery,Medium,South,8,1,1,Private,159041.31
+EP1173,46-60,Cardiology,High,West,7,2,5,Private,227015.07
+EP1174,46-60,Orthopedics,Low,South,10,2,9,Self-Pay,171093.37
+EP1175,18-30,Orthopedics,High,Central,4,5,8,Private,195019.28
+EP1176,46-60,Oncology,Medium,West,15,1,3,Private,243588.2
+EP1177,46-60,Oncology,Medium,North,4,1,3,Self-Pay,131665.12
+EP1178,60+,Cardiology,Low,West,3,2,1,Public,131291.22
+EP1179,46-60,Orthopedics,Low,Central,5,3,3,Self-Pay,124816.76
+EP1180,46-60,Orthopedics,Medium,Central,3,0,1,Self-Pay,115788.28
+EP1181,31-45,Oncology,Medium,Central,13,0,8,Self-Pay,200431.0
+EP1182,60+,Orthopedics,High,Central,8,2,1,Private,169476.78
+EP1183,60+,General Surgery,Low,Central,7,1,5,Private,97626.36
+EP1184,60+,Oncology,Medium,North,13,5,9,Private,262071.53
+EP1185,60+,Cardiology,Medium,South,3,3,7,Public,163461.14
+EP1186,60+,Oncology,Low,Central,9,2,4,Private,154692.86
+EP1187,60+,Orthopedics,Low,Central,12,0,9,Public,157041.77
+EP1188,18-30,Cardiology,Medium,West,14,4,9,Private,262563.28
+EP1189,46-60,Oncology,Medium,North,13,1,2,Self-Pay,212030.47
+EP1190,60+,General Surgery,Medium,North,5,4,6,Private,154132.22
+EP1191,46-60,General Surgery,Medium,South,9,5,4,Public,207500.44
+EP1192,46-60,Oncology,Medium,North,7,2,8,Public,189058.81
+EP1193,18-30,General Surgery,Low,West,15,0,7,Private,198954.48
+EP1194,60+,General Surgery,Medium,West,7,3,7,Self-Pay,186077.54
+EP1195,31-45,General Surgery,High,South,6,4,9,Private,223523.02
+EP1196,18-30,Cardiology,Medium,West,2,3,5,Private,155632.87
+EP1197,31-45,General Surgery,Medium,Central,9,5,6,Private,165271.88
+EP1198,46-60,General Surgery,Medium,Central,6,0,1,Self-Pay,123462.59
+EP1199,46-60,General Surgery,High,West,8,4,6,Public,225280.68
+EP1200,18-30,Cardiology,High,South,1,5,2,Self-Pay,198768.79
+EP1201,18-30,Oncology,Medium,North,5,3,6,Public,187185.65
+EP1202,31-45,Orthopedics,High,South,12,3,9,Public,263797.86
+EP1203,60+,General Surgery,Low,North,1,4,8,Public,132355.21
+EP1204,31-45,Oncology,Low,West,10,0,9,Self-Pay,172218.55
+EP1205,18-30,General Surgery,High,West,11,3,8,Private,272082.22
+EP1206,31-45,Cardiology,High,Central,14,2,3,Private,244558.69
+EP1207,18-30,Oncology,Low,North,8,5,8,Private,204402.95
+EP1208,31-45,Cardiology,Medium,South,8,4,6,Private,207737.24
+EP1209,18-30,General Surgery,Low,West,1,1,6,Private,60223.14
+EP1210,18-30,General Surgery,Medium,South,9,1,6,Self-Pay,155021.21
+EP1211,18-30,Cardiology,High,Central,2,0,3,Self-Pay,136253.15
+EP1212,60+,Orthopedics,Medium,North,12,2,1,Self-Pay,189493.26
+EP1213,31-45,Cardiology,Medium,North,9,3,4,Self-Pay,210054.97
+EP1214,31-45,General Surgery,Medium,West,1,1,6,Self-Pay,134275.55
+EP1215,31-45,Cardiology,Low,North,12,0,2,Self-Pay,163107.21
+EP1216,18-30,Orthopedics,Medium,West,10,5,7,Self-Pay,235342.31
+EP1217,31-45,Cardiology,Medium,Central,14,2,7,Private,205615.78
+EP1218,31-45,Orthopedics,High,North,14,2,4,Public,226738.8
+EP1219,18-30,Orthopedics,High,West,9,0,4,Self-Pay,198005.56
+EP1220,46-60,Cardiology,Low,South,4,0,1,Public,102253.99
+EP1221,18-30,Cardiology,High,West,9,3,2,Self-Pay,253779.73
+EP1222,31-45,Oncology,High,North,7,0,9,Self-Pay,220074.17
+EP1223,18-30,General Surgery,High,Central,11,3,8,Private,221158.54
+EP1224,46-60,Orthopedics,Medium,North,6,3,8,Public,166910.4
+EP1225,18-30,Oncology,Medium,North,15,4,9,Private,247294.6
+EP1226,31-45,Cardiology,Medium,West,5,2,7,Private,152888.93
+EP1227,46-60,General Surgery,Low,South,11,5,9,Public,186115.16
+EP1228,60+,Oncology,Low,North,9,2,2,Private,165515.92
+EP1229,31-45,Orthopedics,Low,South,2,2,6,Self-Pay,125048.53
+EP1230,46-60,Oncology,Medium,West,14,4,3,Self-Pay,275529.79
+EP1231,46-60,Orthopedics,High,South,13,3,6,Self-Pay,274404.59
+EP1232,60+,Cardiology,Medium,West,11,3,3,Self-Pay,213468.85
+EP1233,18-30,General Surgery,Low,Central,14,0,8,Self-Pay,169731.16
+EP1234,18-30,General Surgery,High,South,12,4,4,Private,239707.15
+EP1235,31-45,General Surgery,High,South,2,0,6,Private,153600.72
+EP1236,60+,Cardiology,High,Central,11,4,9,Self-Pay,229905.08
+EP1237,18-30,Orthopedics,High,South,12,0,2,Self-Pay,202034.65
+EP1238,60+,Cardiology,Medium,Central,15,1,2,Private,216331.38
+EP1239,18-30,General Surgery,High,North,9,2,7,Public,207073.98
+EP1240,46-60,Cardiology,Low,West,12,2,2,Private,182728.36
+EP1241,18-30,Cardiology,Medium,Central,3,5,2,Private,167733.1
+EP1242,60+,Cardiology,Low,South,8,3,4,Private,187088.46
+EP1243,46-60,Orthopedics,Low,Central,11,5,9,Private,188800.63
+EP1244,46-60,Oncology,Low,South,15,1,8,Private,229021.56
+EP1245,46-60,Oncology,Medium,North,9,5,2,Public,221422.89
+EP1246,60+,Cardiology,High,Central,8,2,8,Self-Pay,176074.78
+EP1247,31-45,Oncology,Medium,North,4,3,4,Self-Pay,153889.68
+EP1248,31-45,Oncology,Low,West,12,1,2,Public,203357.05
+EP1249,31-45,Cardiology,High,South,1,2,7,Self-Pay,171448.75
+EP1250,60+,Cardiology,Medium,South,4,0,6,Self-Pay,147478.05
+EP1251,46-60,General Surgery,Medium,North,14,4,5,Self-Pay,224016.49
+EP1252,31-45,Oncology,Medium,West,9,1,1,Public,204335.19
+EP1253,60+,Orthopedics,Medium,Central,2,3,2,Public,103634.5
+EP1254,31-45,Cardiology,Medium,Central,3,5,8,Self-Pay,174230.47
+EP1255,18-30,General Surgery,High,South,10,5,1,Self-Pay,237215.03
+EP1256,31-45,Orthopedics,Medium,North,8,1,3,Self-Pay,145502.71
+EP1257,31-45,Oncology,Medium,North,6,3,2,Private,169718.44
+EP1258,46-60,General Surgery,High,Central,8,1,5,Private,176229.77
+EP1259,60+,Cardiology,High,West,7,3,4,Private,240431.04
+EP1260,46-60,Orthopedics,Low,West,14,5,7,Public,240538.16
+EP1261,46-60,Cardiology,Low,Central,13,2,5,Self-Pay,181136.57
+EP1262,46-60,Oncology,Low,Central,13,0,8,Public,173518.07
+EP1263,46-60,Orthopedics,Medium,North,5,2,4,Public,141153.77
+EP1264,46-60,Oncology,Medium,West,9,0,6,Public,184265.36
+EP1265,31-45,Oncology,Low,Central,4,5,4,Self-Pay,149776.78
+EP1266,46-60,General Surgery,High,Central,6,2,2,Private,169136.11
+EP1267,46-60,Cardiology,Medium,South,2,2,1,Self-Pay,141196.87
+EP1268,60+,Orthopedics,Low,Central,15,1,1,Self-Pay,148689.49
+EP1269,18-30,Oncology,Medium,Central,2,4,8,Public,153242.76
+EP1270,31-45,Oncology,Medium,West,2,5,4,Public,178925.22
+EP1271,31-45,Orthopedics,Low,North,10,3,5,Public,171491.56
+EP1272,31-45,Oncology,Medium,West,7,5,8,Private,216127.17
+EP1273,46-60,General Surgery,High,North,13,3,7,Private,236773.12
+EP1274,46-60,General Surgery,Medium,South,2,3,8,Private,123373.02
+EP1275,46-60,General Surgery,Medium,Central,15,0,8,Self-Pay,187305.79
+EP1276,60+,General Surgery,Medium,South,15,3,6,Public,228683.9
+EP1277,18-30,Oncology,Low,North,12,3,2,Self-Pay,194249.43
+EP1278,46-60,Orthopedics,Low,West,15,1,6,Private,190215.67
+EP1279,18-30,Orthopedics,Medium,West,13,2,1,Public,201634.84
+EP1280,60+,Orthopedics,Low,South,2,5,1,Private,122583.69
+EP1281,31-45,Orthopedics,Low,North,15,5,3,Public,241016.0
+EP1282,46-60,Cardiology,High,South,9,3,3,Public,250524.24
+EP1283,18-30,Orthopedics,High,South,7,4,5,Self-Pay,220191.5
+EP1284,18-30,Cardiology,High,Central,11,5,1,Self-Pay,240982.34
+EP1285,46-60,Cardiology,High,South,3,3,6,Private,214610.5
+EP1286,31-45,General Surgery,Low,Central,3,0,7,Self-Pay,73707.83
+EP1287,31-45,Cardiology,High,Central,7,0,3,Self-Pay,155994.67
+EP1288,31-45,Oncology,Low,West,5,0,4,Self-Pay,113562.7
+EP1289,60+,Cardiology,High,Central,10,3,3,Public,234767.2
+EP1290,18-30,General Surgery,High,Central,14,1,1,Self-Pay,200207.25
+EP1291,18-30,Cardiology,High,West,14,4,8,Private,310545.9
+EP1292,18-30,Oncology,High,South,6,3,2,Public,218229.15
+EP1293,60+,Oncology,Medium,North,13,1,1,Public,191065.21
+EP1294,18-30,Oncology,Medium,North,12,1,8,Self-Pay,205184.39
+EP1295,60+,General Surgery,Medium,North,8,5,7,Public,177767.58
+EP1296,31-45,General Surgery,Medium,South,9,3,7,Private,198359.93
+EP1297,46-60,Orthopedics,Low,Central,1,3,4,Private,116410.73
+EP1298,18-30,General Surgery,Medium,North,3,1,9,Public,125726.93
+EP1299,18-30,Oncology,High,South,11,1,6,Self-Pay,234346.41
+EP1300,31-45,Oncology,Low,Central,7,1,2,Self-Pay,140459.01
+EP1301,46-60,General Surgery,High,West,6,5,1,Public,229654.82
+EP1302,60+,Cardiology,High,North,7,3,1,Private,222260.0
+EP1303,46-60,General Surgery,High,Central,8,1,9,Public,183150.43
+EP1304,31-45,General Surgery,High,North,6,0,4,Self-Pay,158106.21
+EP1305,31-45,Oncology,Medium,North,3,3,5,Self-Pay,165874.0
+EP1306,46-60,Orthopedics,High,North,2,5,3,Public,204242.99
+EP1307,60+,Oncology,High,Central,12,0,4,Private,227124.39
+EP1308,60+,Orthopedics,Low,South,7,2,8,Public,150490.92
+EP1309,18-30,Oncology,Medium,Central,12,3,4,Private,205069.02
+EP1310,60+,General Surgery,High,North,12,2,9,Private,230199.66
+EP1311,46-60,Oncology,Low,Central,12,1,9,Public,171724.41
+EP1312,31-45,Oncology,Medium,West,11,5,6,Public,276697.06
+EP1313,18-30,Oncology,Medium,South,1,1,2,Private,119906.12
+EP1314,18-30,General Surgery,Low,Central,3,5,7,Private,132883.31
+EP1315,31-45,General Surgery,Medium,West,12,4,9,Private,223787.87
+EP1316,60+,General Surgery,High,South,11,1,6,Private,213233.31
+EP1317,31-45,General Surgery,Medium,West,4,2,3,Self-Pay,132608.43
+EP1318,60+,Orthopedics,Low,South,13,5,7,Public,232782.91
+EP1319,31-45,Orthopedics,Low,Central,14,1,5,Private,164389.31
+EP1320,46-60,Cardiology,Medium,West,1,3,1,Public,125479.54
+EP1321,60+,General Surgery,High,North,5,5,3,Private,200028.98
+EP1322,46-60,Orthopedics,Low,West,10,5,5,Public,194924.94
+EP1323,18-30,Oncology,Medium,South,3,1,7,Public,176446.06
+EP1324,31-45,General Surgery,Low,Central,2,4,3,Private,98380.67
+EP1325,18-30,Cardiology,Medium,South,15,1,6,Private,223264.37
+EP1326,18-30,Cardiology,High,West,3,2,5,Public,219197.61
+EP1327,18-30,Cardiology,High,West,8,2,1,Public,230241.68
+EP1328,18-30,Oncology,Low,North,6,5,6,Public,177158.71
+EP1329,31-45,Orthopedics,Medium,Central,13,5,8,Self-Pay,215009.03
+EP1330,18-30,Oncology,Low,Central,14,1,1,Private,183190.2
+EP1331,31-45,General Surgery,Medium,West,7,2,2,Self-Pay,154046.72
+EP1332,31-45,Cardiology,Medium,Central,12,2,4,Self-Pay,201682.11
+EP1333,46-60,Oncology,Low,North,6,4,2,Private,159447.88
+EP1334,60+,Oncology,Medium,South,6,3,9,Private,213933.31
+EP1335,60+,Orthopedics,Medium,Central,12,4,8,Self-Pay,182140.54
+EP1336,31-45,Orthopedics,High,West,3,0,8,Private,170071.7
+EP1337,46-60,Cardiology,High,South,12,4,4,Public,265873.85
+EP1338,31-45,Oncology,Low,South,13,1,5,Public,197259.44
+EP1339,31-45,Oncology,High,North,14,3,4,Self-Pay,277405.5
+EP1340,31-45,Orthopedics,Medium,West,8,1,9,Self-Pay,195937.04
+EP1341,46-60,Oncology,Medium,Central,12,0,2,Private,164151.52
+EP1342,60+,Oncology,High,West,7,3,8,Private,229618.48
+EP1343,46-60,Oncology,High,South,7,5,2,Self-Pay,240103.36
+EP1344,18-30,Orthopedics,High,West,6,2,1,Self-Pay,207194.23
+EP1345,46-60,Cardiology,Medium,Central,5,4,3,Public,141260.1
+EP1346,46-60,General Surgery,Medium,Central,10,1,9,Public,154636.63
+EP1347,46-60,Cardiology,High,North,8,0,3,Private,203934.93
+EP1348,46-60,General Surgery,Medium,Central,5,2,9,Public,137298.86
+EP1349,60+,Oncology,Medium,Central,9,4,7,Private,220544.48
+EP1350,18-30,Cardiology,Medium,West,9,2,1,Private,164181.25
+EP1351,60+,General Surgery,Medium,West,1,4,5,Private,134140.69
+EP1352,60+,Orthopedics,Low,South,6,5,9,Public,196926.13
+EP1353,46-60,Orthopedics,Low,North,7,3,3,Self-Pay,132277.42
+EP1354,31-45,Cardiology,High,West,3,2,9,Self-Pay,219417.72
+EP1355,31-45,Cardiology,Low,Central,7,2,5,Public,138171.72
+EP1356,60+,Oncology,Medium,South,11,2,9,Self-Pay,237049.55
+EP1357,60+,Cardiology,Low,West,11,3,6,Private,220450.88
+EP1358,46-60,Oncology,Low,North,7,0,9,Self-Pay,159598.03
+EP1359,60+,Oncology,Low,North,14,4,7,Public,229965.01
+EP1360,46-60,Orthopedics,Low,South,13,5,7,Self-Pay,232984.75
+EP1361,31-45,Orthopedics,High,South,11,2,8,Private,237898.4
+EP1362,31-45,General Surgery,Medium,South,2,3,7,Private,140480.4
+EP1363,18-30,Orthopedics,High,South,7,0,9,Public,184337.88
+EP1364,31-45,Orthopedics,Medium,South,15,4,9,Public,259069.14
+EP1365,60+,Cardiology,Medium,Central,1,3,6,Public,147771.52
+EP1366,31-45,Orthopedics,Medium,Central,5,5,7,Private,166414.76
+EP1367,46-60,General Surgery,Medium,West,9,5,2,Self-Pay,212649.29
+EP1368,31-45,Cardiology,High,North,7,4,9,Self-Pay,279041.15
+EP1369,18-30,General Surgery,Medium,Central,7,2,1,Public,130652.63
+EP1370,31-45,Orthopedics,Medium,Central,11,5,1,Self-Pay,201370.31
+EP1371,46-60,General Surgery,High,Central,13,0,3,Self-Pay,197722.35
+EP1372,46-60,Cardiology,High,West,12,3,6,Public,278701.24
+EP1373,60+,Oncology,High,South,2,0,5,Public,183614.75
+EP1374,31-45,General Surgery,Medium,West,8,2,2,Private,158022.86
+EP1375,46-60,General Surgery,High,North,3,0,9,Private,145409.47
+EP1376,18-30,Cardiology,Medium,North,15,0,4,Private,189584.13
+EP1377,60+,Cardiology,Medium,North,8,1,4,Private,164366.9
+EP1378,18-30,General Surgery,Low,North,3,0,5,Self-Pay,93977.21
+EP1379,31-45,Orthopedics,Medium,Central,10,4,8,Self-Pay,184722.43
+EP1380,31-45,General Surgery,Low,Central,7,3,4,Private,130460.13
+EP1381,31-45,Cardiology,Medium,West,2,1,5,Private,135947.68
+EP1382,60+,Oncology,High,South,4,3,4,Public,208711.38
+EP1383,46-60,Oncology,Low,North,11,3,6,Self-Pay,181343.52
+EP1384,60+,Orthopedics,Low,West,6,2,3,Self-Pay,153779.26
+EP1385,18-30,General Surgery,Low,Central,11,2,8,Private,160706.29
+EP1386,60+,Oncology,High,Central,9,1,6,Self-Pay,244483.45
+EP1387,18-30,General Surgery,Medium,South,5,5,5,Public,186552.96
+EP1388,60+,Cardiology,Medium,South,13,2,2,Public,231686.53
+EP1389,46-60,Oncology,High,South,9,2,7,Self-Pay,229887.76
+EP1390,18-30,Orthopedics,High,West,15,2,2,Private,243872.98
+EP1391,31-45,Cardiology,Medium,Central,5,3,1,Self-Pay,147507.74
+EP1392,31-45,Orthopedics,Medium,Central,10,1,7,Public,152722.61
+EP1393,60+,Cardiology,High,South,8,3,5,Private,228704.56
+EP1394,31-45,Oncology,Medium,North,13,4,1,Self-Pay,265755.17
+EP1395,18-30,Orthopedics,Low,South,13,3,4,Private,211958.51
+EP1396,31-45,Orthopedics,High,West,1,4,4,Private,175647.13
+EP1397,46-60,Cardiology,Medium,South,7,0,7,Public,137366.55
+EP1398,46-60,Orthopedics,Medium,South,4,0,9,Private,126080.75
+EP1399,60+,Cardiology,Medium,West,5,4,2,Self-Pay,175588.67
+EP1400,18-30,Cardiology,Low,South,6,4,1,Private,155744.84
+EP1401,46-60,Cardiology,Low,Central,5,3,2,Private,114151.44
+EP1402,46-60,Cardiology,High,North,12,4,7,Self-Pay,285178.21
+EP1403,18-30,Oncology,Low,South,1,1,6,Public,109622.47
+EP1404,31-45,Cardiology,Medium,West,12,0,4,Public,206732.93
+EP1405,31-45,General Surgery,Medium,North,9,0,1,Self-Pay,136726.65
+EP1406,60+,Orthopedics,Low,West,2,5,1,Self-Pay,144086.72
+EP1407,31-45,General Surgery,High,North,9,4,5,Public,220704.96
+EP1408,18-30,Oncology,Low,North,10,2,1,Private,162240.16
+EP1409,46-60,General Surgery,Medium,South,2,2,7,Self-Pay,119936.95
+EP1410,31-45,Orthopedics,Medium,Central,9,4,1,Private,164986.18
+EP1411,60+,General Surgery,Low,South,6,1,1,Self-Pay,131734.61
+EP1412,31-45,Oncology,Low,West,11,2,2,Public,195843.06
+EP1413,18-30,Cardiology,High,West,9,5,3,Private,265705.59
+EP1414,60+,General Surgery,High,North,13,4,1,Private,251424.32
+EP1415,31-45,Oncology,Low,North,6,1,9,Self-Pay,157139.16
+EP1416,60+,Oncology,Medium,Central,6,1,8,Private,176460.12
+EP1417,18-30,Orthopedics,High,South,13,3,5,Self-Pay,257615.07
+EP1418,46-60,Orthopedics,High,West,11,1,2,Public,219141.32
+EP1419,18-30,General Surgery,Medium,North,14,2,5,Private,189656.72
+EP1420,18-30,Cardiology,Medium,Central,2,2,6,Self-Pay,153200.57
+EP1421,18-30,Oncology,Medium,West,8,4,1,Private,212487.1
+EP1422,18-30,General Surgery,High,North,3,4,4,Self-Pay,164651.49
+EP1423,46-60,Oncology,High,West,7,1,9,Self-Pay,240411.93
+EP1424,46-60,Oncology,Low,Central,5,5,2,Self-Pay,149699.35
+EP1425,60+,Cardiology,Medium,Central,3,0,5,Public,112324.79
+EP1426,31-45,Cardiology,High,West,1,3,1,Private,183129.04
+EP1427,46-60,General Surgery,High,South,8,0,4,Public,199691.82
+EP1428,46-60,Cardiology,High,West,3,1,4,Self-Pay,183494.02
+EP1429,31-45,Cardiology,High,North,2,1,6,Self-Pay,161027.56
+EP1430,46-60,General Surgery,Medium,South,1,0,9,Public,99221.02
+EP1431,18-30,Cardiology,Medium,North,4,3,3,Public,165017.37
+EP1432,18-30,Orthopedics,Medium,West,13,0,9,Private,185799.91
+EP1433,31-45,Oncology,Low,South,8,4,6,Self-Pay,186847.81
+EP1434,60+,Oncology,Medium,North,13,2,7,Public,234751.75
+EP1435,60+,Oncology,High,West,3,5,2,Self-Pay,208944.97
+EP1436,31-45,Oncology,Low,West,14,4,6,Self-Pay,245799.79
+EP1437,31-45,General Surgery,High,South,1,2,6,Private,150500.82
+EP1438,18-30,Oncology,Medium,West,4,5,2,Private,207179.38
+EP1439,60+,Oncology,High,Central,9,5,2,Private,235496.61
+EP1440,46-60,Oncology,Low,North,13,5,2,Public,240500.3
+EP1441,18-30,Oncology,Medium,North,1,1,1,Self-Pay,122986.48
+EP1442,31-45,Orthopedics,Medium,West,12,5,5,Public,263392.41
+EP1443,60+,Oncology,Medium,West,14,3,8,Public,251300.13
+EP1444,46-60,Orthopedics,High,Central,11,0,2,Private,205905.52
+EP1445,46-60,General Surgery,High,South,2,3,5,Self-Pay,165866.47
+EP1446,18-30,Cardiology,Low,West,9,0,8,Self-Pay,182712.4
+EP1447,60+,Oncology,Medium,West,2,4,5,Private,194197.82
+EP1448,60+,Cardiology,Medium,West,13,4,2,Self-Pay,207852.11
+EP1449,31-45,Cardiology,Medium,West,3,0,3,Private,134550.02
+EP1450,60+,General Surgery,High,North,7,3,6,Public,214471.44
+EP1451,60+,Cardiology,High,West,3,0,5,Public,190743.11
+EP1452,18-30,Orthopedics,Medium,North,9,5,4,Private,189460.35
+EP1453,60+,Cardiology,High,West,6,1,4,Public,211784.11
+EP1454,46-60,Cardiology,Medium,South,3,4,5,Public,173700.88
+EP1455,18-30,Cardiology,High,Central,9,1,2,Private,197676.91
+EP1456,18-30,Oncology,Medium,South,1,5,9,Public,201267.24
+EP1457,31-45,Oncology,High,West,10,5,2,Self-Pay,295630.52
+EP1458,60+,Orthopedics,High,West,3,4,2,Public,188206.08
+EP1459,31-45,Orthopedics,Medium,West,1,4,9,Private,164185.03
+EP1460,46-60,Oncology,High,South,2,5,3,Self-Pay,219453.62
+EP1461,18-30,Orthopedics,Low,West,12,2,7,Self-Pay,190902.77
+EP1462,18-30,Oncology,Medium,South,8,1,4,Public,184194.7
+EP1463,18-30,General Surgery,Medium,North,7,1,6,Self-Pay,147611.85
+EP1464,46-60,Cardiology,High,Central,2,2,4,Private,153776.22
+EP1465,46-60,Cardiology,High,Central,2,3,7,Self-Pay,188096.44
+EP1466,31-45,Orthopedics,High,South,9,1,1,Public,216831.7
+EP1467,31-45,Oncology,High,North,13,0,3,Public,229913.08
+EP1468,31-45,Oncology,Medium,South,13,5,3,Self-Pay,275659.96
+EP1469,60+,Orthopedics,High,North,6,5,1,Private,202395.68
+EP1470,18-30,Oncology,Medium,West,5,2,6,Private,195348.44
+EP1471,18-30,General Surgery,Medium,North,10,1,9,Public,190217.75
+EP1472,31-45,Cardiology,Low,North,6,3,8,Public,161945.87
+EP1473,18-30,Orthopedics,High,North,9,1,7,Private,200874.03
+EP1474,31-45,Orthopedics,High,Central,11,5,8,Self-Pay,239435.8
+EP1475,60+,Oncology,Medium,North,7,4,6,Self-Pay,211162.28
+EP1476,60+,Orthopedics,Low,West,15,0,9,Self-Pay,224825.85
+EP1477,46-60,General Surgery,High,West,10,2,3,Self-Pay,198762.21
+EP1478,60+,Oncology,Low,West,10,4,9,Private,229477.9
+EP1479,31-45,Oncology,High,North,14,3,4,Public,277583.13
+EP1480,60+,Oncology,High,South,9,4,7,Public,265561.74
+EP1481,46-60,Oncology,Medium,South,4,4,9,Self-Pay,200070.62
+EP1482,18-30,General Surgery,Low,West,2,3,2,Private,96993.64
+EP1483,31-45,Oncology,High,Central,12,4,2,Private,263917.86
+EP1484,18-30,Orthopedics,High,South,8,2,9,Self-Pay,242909.93
+EP1485,46-60,General Surgery,Medium,North,4,5,3,Self-Pay,156037.62
+EP1486,46-60,Cardiology,High,South,13,1,9,Self-Pay,262626.26
+EP1487,46-60,Cardiology,Low,West,9,4,5,Public,191883.56
+EP1488,18-30,Orthopedics,Medium,Central,15,2,6,Self-Pay,206583.38
+EP1489,18-30,Orthopedics,High,South,15,1,2,Public,270253.97
+EP1490,18-30,General Surgery,High,South,4,1,8,Private,172355.19
+EP1491,18-30,Cardiology,Low,West,15,4,9,Private,244076.81
+EP1492,46-60,Cardiology,High,Central,8,2,2,Public,190226.86
+EP1493,46-60,Cardiology,Medium,Central,9,5,6,Public,212541.64
+EP1494,31-45,Cardiology,Medium,West,13,4,6,Public,244962.16
+EP1495,31-45,Cardiology,Low,North,9,3,8,Public,183735.53
+EP1496,18-30,Oncology,High,South,10,1,5,Self-Pay,248154.6
+EP1497,60+,Orthopedics,Low,North,4,4,9,Private,142957.65
+EP1498,60+,Oncology,Medium,South,1,1,1,Self-Pay,105387.13
+EP1499,46-60,Cardiology,Medium,South,15,2,9,Public,236903.37
+EP1500,46-60,General Surgery,High,North,3,0,7,Self-Pay,137654.8

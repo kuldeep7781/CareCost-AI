@@ -1,0 +1,5 @@
+predicted_cost,actual_cost,variance,deviation_percentage,status,age_band,treatment_category,complexity,region,planned_stay_days,planned_procedures,planned_investigations,insurance_category,episode_id,recorded_at
+231730.12,1000.0,-230730.12,-99.57,Under Budget,31-45,Cardiology,Low,North,10,7,8,Public,c10b22ce,2026-12-13T04:14:04.345260+00:00
+217983.15,245434.0,27450.85,12.59,Over Budget,46-60,Orthopedics,Medium,North,8,6,8,Self-Pay,fb46c837,2026-12-13T04:15:35.127917+00:00
+200132.7,231114.0,30981.3,15.48,Over Budget,46-60,Oncology,High,Central,5,3,4,Private,34a0656b,2026-12-13T08:19:56.015285+00:00
+211506.16,221224.0,9717.84,4.59,Within Budget,31-45,General Surgery,Medium,North,9,7,3,Self-Pay,fed651bc,2026-12-13T08:22:55.661752+00:00
